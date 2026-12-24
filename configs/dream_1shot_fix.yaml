@@ -1,0 +1,6 @@
+{
+  "profile": "1shot",
+  "prompt": "extract/v1_1shot_neutral.json",
+  "normalize_time": true,
+  "date_precision_note": "Month-only example dates require UTC precision-aware normalization."
+}

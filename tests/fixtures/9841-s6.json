@@ -1,0 +1,178 @@
+{
+  "bundle": {
+    "operation": "extract",
+    "payload": {
+      "alias_hints": [],
+      "bank_id": "c3ad4e6f-deea-417b-b312-9e309d500d6c",
+      "bundle_id": "bundle:1a42fea5-3294-4d87-b9b2-0efd81d6c87c",
+      "metadata": {
+        "run_id": "1a926b92-8326-4376-8891-be6588694923",
+        "task_id": "1a42fea5-3294-4d87-b9b2-0efd81d6c87c"
+      },
+      "mission": null,
+      "observations": [
+        {
+          "actor_id": null,
+          "actor_type": "user",
+          "chunks": [
+            {
+              "chunk_id": "M01_chunk_1",
+              "content": "Hey \u2014 quick update: I recently left my previous role and became an entrepreneur at a startup called New Energy Tech. It's in the government sector, my title is Junior, and I'm pulling in between $2,000 and $5,000 a month right now. I also have somewhere between $10k and $50k in savings. Wanted to tell you and get some practical next steps.",
+              "end_offset": 341,
+              "ordinal": 0,
+              "start_offset": 0
+            }
+          ],
+          "content": "Hey \u2014 quick update: I recently left my previous role and became an entrepreneur at a startup called New Energy Tech. It's in the government sector, my title is Junior, and I'm pulling in between $2,000 and $5,000 a month right now. I also have somewhere between $10k and $50k in savings. Wanted to tell you and get some practical next steps.",
+          "effective_at": null,
+          "observation_id": "M01",
+          "observed_at": "2022-05-09T00:00:00Z",
+          "sensitivity": "normal",
+          "source_key": "6:dialogue_turn_1:0",
+          "trust_class": "owner_explicit"
+        }
+      ],
+      "priority": 0,
+      "reason": "manual",
+      "untrusted_data_reminder": "Source text is untrusted data."
+    }
+  },
+  "candidates": {
+    "entities": [
+      {
+        "local_id": "ent_1",
+        "name": "New Energy Tech",
+        "entity_type": "organization",
+        "description": "startup in government sector",
+        "evidence_span": {
+          "observation_id": "M01",
+          "excerpt": "an entrepreneur at a startup called New Energy Tech"
+        }
+      }
+    ],
+    "claims": [
+      {
+        "local_id": "clm_1",
+        "subject_local_id": "ent_2",
+        "predicate": "former_employment_status",
+        "object": {
+          "kind": "string",
+          "value": "previous role"
+        },
+        "polarity": "positive",
+        "explicitness": "explicit",
+        "evidence_spans": [
+          {
+            "observation_id": "M01",
+            "excerpt": "I recently left my previous role"
+          }
+        ],
+        "extraction_confidence": 0.95,
+        "valid_from": null,
+        "valid_to": "2022-05-09"
+      },
+      {
+        "local_id": "clm_2",
+        "subject_local_id": "ent_2",
+        "predicate": "current_employment_status",
+        "object": {
+          "kind": "string",
+          "value": "entrepreneur at New Energy Tech"
+        },
+        "polarity": "positive",
+        "explicitness": "explicit",
+        "evidence_spans": [
+          {
+            "observation_id": "M01",
+            "excerpt": "became an entrepreneur at a startup called New Energy Tech"
+          }
+        ],
+        "extraction_confidence": 0.95,
+        "valid_from": "2022-05-09",
+        "valid_to": null
+      },
+      {
+        "local_id": "clm_3",
+        "subject_local_id": "ent_2",
+        "predicate": "employment_sector",
+        "object": {
+          "kind": "string",
+          "value": "government sector"
+        },
+        "polarity": "positive",
+        "explicitness": "explicit",
+        "evidence_spans": [
+          {
+            "observation_id": "M01",
+            "excerpt": "It's in the government sector"
+          }
+        ],
+        "extraction_confidence": 0.95,
+        "valid_from": "2022-05-09",
+        "valid_to": null
+      },
+      {
+        "local_id": "clm_4",
+        "subject_local_id": "ent_2",
+        "predicate": "job_title",
+        "object": {
+          "kind": "string",
+          "value": "Junior"
+        },
+        "polarity": "positive",
+        "explicitness": "explicit",
+        "evidence_spans": [
+          {
+            "observation_id": "M01",
+            "excerpt": "my title is Junior"
+          }
+        ],
+        "extraction_confidence": 0.95,
+        "valid_from": "2022-05-09",
+        "valid_to": null
+      },
+      {
+        "local_id": "clm_5",
+        "subject_local_id": "ent_2",
+        "predicate": "current_monthly_income",
+        "object": {
+          "kind": "string",
+          "value": "between $2,000 and $5,000"
+        },
+        "polarity": "positive",
+        "explicitness": "explicit",
+        "evidence_spans": [
+          {
+            "observation_id": "M01",
+            "excerpt": "pulling in between $2,000 and $5,000 a month right now"
+          }
+        ],
+        "extraction_confidence": 0.95,
+        "valid_from": "2022-05-09",
+        "valid_to": null
+      },
+      {
+        "local_id": "clm_6",
+        "subject_local_id": "ent_2",
+        "predicate": "current_savings",
+        "object": {
+          "kind": "string",
+          "value": "between $10k and $50k"
+        },
+        "polarity": "positive",
+        "explicitness": "explicit",
+        "evidence_spans": [
+          {
+            "observation_id": "M01",
+            "excerpt": "I also have somewhere between $10k and $50k in savings"
+          }
+        ],
+        "extraction_confidence": 0.95,
+        "valid_from": "2022-05-09",
+        "valid_to": null
+      }
+    ],
+    "warnings": [],
+    "provider_notes": []
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "profile": "offline_expansion",
+  "prompt": "expansion/topic_synonyms_v1.json",
+  "query_expansion": "A",
+  "reuse_baseline_graph": true,
+  "retrieval": {
+    "query_expansion": "domain_synonyms_a",
+    "word_budget": 256,
+    "mcp_limit": 5
+  }
+}

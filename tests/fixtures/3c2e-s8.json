@@ -1,0 +1,558 @@
+{
+  "bundle": {
+    "operation": "extract",
+    "payload": {
+      "alias_hints": [],
+      "bank_id": "b09a1719-64df-4395-b3a3-f3fd6fc48823",
+      "bundle_id": "bundle:2f6150c6-dfea-41c9-b8e0-f47bb7ce58ef",
+      "metadata": {
+        "run_id": "ff56b737-1b39-4a4c-93ab-3dcc6ceb65e2",
+        "task_id": "2f6150c6-dfea-41c9-b8e0-f47bb7ce58ef"
+      },
+      "mission": null,
+      "observations": [
+        {
+          "actor_id": null,
+          "actor_type": "user",
+          "chunks": [
+            {
+              "chunk_id": "M01_chunk_1",
+              "content": "Hey \u2014 quick update: I just started a new job. I'm now employed as a Director at Huaxin Consulting, a medium-sized company in the education industry. My expected monthly income falls in the 25,000\u201350,000 range and right now my savings sit between 0 and 10,000. I want help getting settled into the role and handling the financial side of things.",
+              "end_offset": 344,
+              "ordinal": 0,
+              "start_offset": 0
+            }
+          ],
+          "content": "Hey \u2014 quick update: I just started a new job. I'm now employed as a Director at Huaxin Consulting, a medium-sized company in the education industry. My expected monthly income falls in the 25,000\u201350,000 range and right now my savings sit between 0 and 10,000. I want help getting settled into the role and handling the financial side of things.",
+          "effective_at": null,
+          "observation_id": "M01",
+          "observed_at": "2022-05-17T00:00:00Z",
+          "sensitivity": "normal",
+          "source_key": "8:dialogue_turn_1:0",
+          "trust_class": "owner_explicit"
+        },
+        {
+          "actor_id": null,
+          "actor_type": "agent",
+          "chunks": [
+            {
+              "chunk_id": "M02_chunk_1",
+              "content": "Congrats, that's a big step \u2014 Director at an education consulting firm sounds like an excellent move. We can tackle this two ways: practical onboarding and role priorities, plus a simple financial plan to match your new pay and current savings. Which would you like to start with first \u2014 settling into the role or building a monthly budget and savings timeline?",
+              "end_offset": 361,
+              "ordinal": 0,
+              "start_offset": 0
+            }
+          ],
+          "content": "Congrats, that's a big step \u2014 Director at an education consulting firm sounds like an excellent move. We can tackle this two ways: practical onboarding and role priorities, plus a simple financial plan to match your new pay and current savings. Which would you like to start with first \u2014 settling into the role or building a monthly budget and savings timeline?",
+          "effective_at": null,
+          "observation_id": "M02",
+          "observed_at": "2022-05-17T00:00:01Z",
+          "sensitivity": "normal",
+          "source_key": "8:dialogue_turn_1:1",
+          "trust_class": "model_generated"
+        },
+        {
+          "actor_id": null,
+          "actor_type": "user",
+          "chunks": [
+            {
+              "chunk_id": "M03_chunk_1",
+              "content": "Let's start with the role. I'm excited but a bit anxious about leading a team and taking on more strategic responsibilities. Any advice on how to adjust in the coming weeks?",
+              "end_offset": 173,
+              "ordinal": 0,
+              "start_offset": 0
+            }
+          ],
+          "content": "Let's start with the role. I'm excited but a bit anxious about leading a team and taking on more strategic responsibilities. Any advice on how to adjust in the coming weeks?",
+          "effective_at": null,
+          "observation_id": "M03",
+          "observed_at": "2022-05-17T00:00:02Z",
+          "sensitivity": "normal",
+          "source_key": "8:dialogue_turn_2:2",
+          "trust_class": "owner_explicit"
+        },
+        {
+          "actor_id": null,
+          "actor_type": "agent",
+          "chunks": [
+            {
+              "chunk_id": "M04_chunk_1",
+              "content": "Totally normal to feel that way. A structured approach helps: create a 30/60/90-day plan focused on listening, diagnosing, and acting. In the first 30 days prioritize one-on-one meetings with direct reports and key stakeholders to understand pain points and expectations. In days 31\u201360 start shaping priorities and quick wins. By 90 days begin executing bigger initiatives and delegating operational tasks. Want a checklist for the first month with specific conversation prompts and meeting goals?",
+              "end_offset": 497,
+              "ordinal": 0,
+              "start_offset": 0
+            }
+          ],
+          "content": "Totally normal to feel that way. A structured approach helps: create a 30/60/90-day plan focused on listening, diagnosing, and acting. In the first 30 days prioritize one-on-one meetings with direct reports and key stakeholders to understand pain points and expectations. In days 31\u201360 start shaping priorities and quick wins. By 90 days begin executing bigger initiatives and delegating operational tasks. Want a checklist for the first month with specific conversation prompts and meeting goals?",
+          "effective_at": null,
+          "observation_id": "M04",
+          "observed_at": "2022-05-17T00:00:03Z",
+          "sensitivity": "normal",
+          "source_key": "8:dialogue_turn_2:3",
+          "trust_class": "model_generated"
+        },
+        {
+          "actor_id": null,
+          "actor_type": "user",
+          "chunks": [
+            {
+              "chunk_id": "M05_chunk_1",
+              "content": "Yes, please \u2014 a one-month checklist would be useful. I want concrete things I can do in meetings so I don't wander in circles.",
+              "end_offset": 126,
+              "ordinal": 0,
+              "start_offset": 0
+            }
+          ],
+          "content": "Yes, please \u2014 a one-month checklist would be useful. I want concrete things I can do in meetings so I don't wander in circles.",
+          "effective_at": null,
+          "observation_id": "M05",
+          "observed_at": "2022-05-17T00:00:04Z",
+          "sensitivity": "normal",
+          "source_key": "8:dialogue_turn_3:4",
+          "trust_class": "owner_explicit"
+        },
+        {
+          "actor_id": null,
+          "actor_type": "agent",
+          "chunks": [
+            {
+              "chunk_id": "M06_chunk_1",
+              "content": "Here\u2019s a focused checklist for month one: 1) Hold 30\u201345 minute one-on-ones with each direct report to ask about their top three challenges and three strengths; 2) Meet key clients or project leads to learn priorities; 3) Review current project pipeline and financials at a glance; 4) Identify one quick operational fix you can sign off on to show momentum; 5) Schedule a team kickoff to set communication norms. For each meeting, bring two questions about obstacles and one suggestion for improving workflow. Would you like sample phrasing for those meeting questions?",
+              "end_offset": 568,
+              "ordinal": 0,
+              "start_offset": 0
+            }
+          ],
+          "content": "Here\u2019s a focused checklist for month one: 1) Hold 30\u201345 minute one-on-ones with each direct report to ask about their top three challenges and three strengths; 2) Meet key clients or project leads to learn priorities; 3) Review current project pipeline and financials at a glance; 4) Identify one quick operational fix you can sign off on to show momentum; 5) Schedule a team kickoff to set communication norms. For each meeting, bring two questions about obstacles and one suggestion for improving workflow. Would you like sample phrasing for those meeting questions?",
+          "effective_at": null,
+          "observation_id": "M06",
+          "observed_at": "2022-05-17T00:00:05Z",
+          "sensitivity": "normal",
+          "source_key": "8:dialogue_turn_3:5",
+          "trust_class": "model_generated"
+        },
+        {
+          "actor_id": null,
+          "actor_type": "user",
+          "chunks": [
+            {
+              "chunk_id": "M07_chunk_1",
+              "content": "Yes, sample phrasing would be great. Also I'm wondering how to balance administrative duties and strategic planning without getting bogged down.",
+              "end_offset": 144,
+              "ordinal": 0,
+              "start_offset": 0
+            }
+          ],
+          "content": "Yes, sample phrasing would be great. Also I'm wondering how to balance administrative duties and strategic planning without getting bogged down.",
+          "effective_at": null,
+          "observation_id": "M07",
+          "observed_at": "2022-05-17T00:00:06Z",
+          "sensitivity": "normal",
+          "source_key": "8:dialogue_turn_4:6",
+          "trust_class": "owner_explicit"
+        },
+        {
+          "actor_id": null,
+          "actor_type": "agent",
+          "chunks": [
+            {
+              "chunk_id": "M08_chunk_1",
+              "content": "For meeting phrasing, try: 'What one thing consumes your time that we could change?' and 'What support would help you be more effective?' To balance admin and strategy, time-block your week: reserve dedicated strategic blocks (two to three longer sessions) and set recurring shorter blocks for admin. Delegate or create standard templates for recurring reports. Also introduce a weekly 15-minute team sync to triage urgent items so they don't siphon strategic time. Want a suggested weekly time-block template?",
+              "end_offset": 510,
+              "ordinal": 0,
+              "start_offset": 0
+            }
+          ],
+          "content": "For meeting phrasing, try: 'What one thing consumes your time that we could change?' and 'What support would help you be more effective?' To balance admin and strategy, time-block your week: reserve dedicated strategic blocks (two to three longer sessions) and set recurring shorter blocks for admin. Delegate or create standard templates for recurring reports. Also introduce a weekly 15-minute team sync to triage urgent items so they don't siphon strategic time. Want a suggested weekly time-block template?",
+          "effective_at": null,
+          "observation_id": "M08",
+          "observed_at": "2022-05-17T00:00:07Z",
+          "sensitivity": "normal",
+          "source_key": "8:dialogue_turn_4:7",
+          "trust_class": "model_generated"
+        },
+        {
+          "actor_id": null,
+          "actor_type": "user",
+          "chunks": [
+            {
+              "chunk_id": "M09_chunk_1",
+              "content": "Yes, but before that I need help with the financial part \u2014 I get that my income is a range and savings are low. How should I start a practical monthly budget when the exact take-home pay isn't fixed yet?",
+              "end_offset": 203,
+              "ordinal": 0,
+              "start_offset": 0
+            }
+          ],
+          "content": "Yes, but before that I need help with the financial part \u2014 I get that my income is a range and savings are low. How should I start a practical monthly budget when the exact take-home pay isn't fixed yet?",
+          "effective_at": null,
+          "observation_id": "M09",
+          "observed_at": "2022-05-17T00:00:08Z",
+          "sensitivity": "normal",
+          "source_key": "8:dialogue_turn_5:8",
+          "trust_class": "owner_explicit"
+        },
+        {
+          "actor_id": null,
+          "actor_type": "agent",
+          "chunks": [
+            {
+              "chunk_id": "M10_chunk_1",
+              "content": "When pay is presented as a range, a percentage-based approach is safest. Build a budget using percentages of take-home rather than fixed amounts, then adjust when you know net pay. Start by separating essentials, short-term savings, long-term savings/investments, taxes/mandatory contributions, and discretionary spending. I can give a flexible percentage template that you can apply to the low and high end of the range once you know net pay. Want the template now?",
+              "end_offset": 466,
+              "ordinal": 0,
+              "start_offset": 0
+            }
+          ],
+          "content": "When pay is presented as a range, a percentage-based approach is safest. Build a budget using percentages of take-home rather than fixed amounts, then adjust when you know net pay. Start by separating essentials, short-term savings, long-term savings/investments, taxes/mandatory contributions, and discretionary spending. I can give a flexible percentage template that you can apply to the low and high end of the range once you know net pay. Want the template now?",
+          "effective_at": null,
+          "observation_id": "M10",
+          "observed_at": "2022-05-17T00:00:09Z",
+          "sensitivity": "normal",
+          "source_key": "8:dialogue_turn_5:9",
+          "trust_class": "model_generated"
+        },
+        {
+          "actor_id": null,
+          "actor_type": "user",
+          "chunks": [
+            {
+              "chunk_id": "M11_chunk_1",
+              "content": "Yes, give me concrete percentage allocations I can adapt.",
+              "end_offset": 57,
+              "ordinal": 0,
+              "start_offset": 0
+            }
+          ],
+          "content": "Yes, give me concrete percentage allocations I can adapt.",
+          "effective_at": null,
+          "observation_id": "M11",
+          "observed_at": "2022-05-17T00:00:10Z",
+          "sensitivity": "normal",
+          "source_key": "8:dialogue_turn_6:10",
+          "trust_class": "owner_explicit"
+        },
+        {
+          "actor_id": null,
+          "actor_type": "agent",
+          "chunks": [
+            {
+              "chunk_id": "M12_chunk_1",
+              "content": "Try this adaptable split: Essentials (housing, food, commute, utilities) 40\u201350%; Emergency savings 15\u201320%; Investments/retirement 10\u201315%; Taxes and social contributions set aside 10\u201315% (if not withheld automatically); Discretionary and professional development 10\u201315%. If you're at the lower end of your pay range, lean toward 50% essentials and 15% savings; at the higher end shift toward 40% essentials and increase investments. Does that feel workable?",
+              "end_offset": 456,
+              "ordinal": 0,
+              "start_offset": 0
+            }
+          ],
+          "content": "Try this adaptable split: Essentials (housing, food, commute, utilities) 40\u201350%; Emergency savings 15\u201320%; Investments/retirement 10\u201315%; Taxes and social contributions set aside 10\u201315% (if not withheld automatically); Discretionary and professional development 10\u201315%. If you're at the lower end of your pay range, lean toward 50% essentials and 15% savings; at the higher end shift toward 40% essentials and increase investments. Does that feel workable?",
+          "effective_at": null,
+          "observation_id": "M12",
+          "observed_at": "2022-05-17T00:00:11Z",
+          "sensitivity": "normal",
+          "source_key": "8:dialogue_turn_6:11",
+          "trust_class": "model_generated"
+        }
+      ],
+      "priority": 0,
+      "reason": "manual",
+      "untrusted_data_reminder": "Source text is untrusted data."
+    }
+  },
+  "candidates": {
+    "entities": [
+      {
+        "local_id": "ent_1",
+        "name": "speaker",
+        "entity_type": "person",
+        "description": null,
+        "evidence_span": {
+          "observation_id": "M01",
+          "excerpt": "I just started a new job. I'm now employed as a Director at Huaxin Consulting..."
+        }
+      }
+    ],
+    "claims": [
+      {
+        "local_id": "clm_1",
+        "subject_local_id": "ent_1",
+        "predicate": "current_employment_title",
+        "object": {
+          "kind": "string",
+          "value": "Director"
+        },
+        "polarity": "positive",
+        "explicitness": "explicit",
+        "evidence_spans": [
+          {
+            "observation_id": "M01",
+            "excerpt": "I'm now employed as a Director at Huaxin Consulting..."
+          }
+        ],
+        "extraction_confidence": 0.98,
+        "valid_from": null,
+        "valid_to": null
+      },
+      {
+        "local_id": "clm_2",
+        "subject_local_id": "ent_1",
+        "predicate": "current_employer",
+        "object": {
+          "kind": "string",
+          "value": "Huaxin Consulting"
+        },
+        "polarity": "positive",
+        "explicitness": "explicit",
+        "evidence_spans": [
+          {
+            "observation_id": "M01",
+            "excerpt": "I'm now employed as a Director at Huaxin Consulting..."
+          }
+        ],
+        "extraction_confidence": 0.98,
+        "valid_from": null,
+        "valid_to": null
+      },
+      {
+        "local_id": "clm_3",
+        "subject_local_id": "ent_1",
+        "predicate": "current_employer_industry",
+        "object": {
+          "kind": "string",
+          "value": "education industry"
+        },
+        "polarity": "positive",
+        "explicitness": "explicit",
+        "evidence_spans": [
+          {
+            "observation_id": "M01",
+            "excerpt": "a medium-sized company in the education industry"
+          }
+        ],
+        "extraction_confidence": 0.98,
+        "valid_from": null,
+        "valid_to": null
+      },
+      {
+        "local_id": "clm_4",
+        "subject_local_id": "ent_1",
+        "predicate": "expected_monthly_income_range",
+        "object": {
+          "kind": "string",
+          "value": "25,000\u201350,000"
+        },
+        "polarity": "positive",
+        "explicitness": "explicit",
+        "evidence_spans": [
+          {
+            "observation_id": "M01",
+            "excerpt": "My expected monthly income falls in the 25,000\u201350,000 range"
+          }
+        ],
+        "extraction_confidence": 0.98,
+        "valid_from": null,
+        "valid_to": null
+      },
+      {
+        "local_id": "clm_5",
+        "subject_local_id": "ent_1",
+        "predicate": "current_savings_amount",
+        "object": {
+          "kind": "string",
+          "value": "between 0 and 10,000"
+        },
+        "polarity": "positive",
+        "explicitness": "explicit",
+        "evidence_spans": [
+          {
+            "observation_id": "M01",
+            "excerpt": "right now my savings sit between 0 and 10,000"
+          }
+        ],
+        "extraction_confidence": 0.98,
+        "valid_from": null,
+        "valid_to": null
+      },
+      {
+        "local_id": "clm_6",
+        "subject_local_id": "ent_1",
+        "predicate": "desired_financial_support",
+        "object": {
+          "kind": "string",
+          "value": "help getting settled into the role and handling the financial side of things"
+        },
+        "polarity": "positive",
+        "explicitness": "explicit",
+        "evidence_spans": [
+          {
+            "observation_id": "M01",
+            "excerpt": "I want help getting settled into the role and handling the financial side of things"
+          }
+        ],
+        "extraction_confidence": 0.98,
+        "valid_from": null,
+        "valid_to": null
+      },
+      {
+        "local_id": "clm_7",
+        "subject_local_id": "ent_1",
+        "predicate": "current_role_emotional_state",
+        "object": {
+          "kind": "string",
+          "value": "excited but anxious about leading a team and taking on more strategic responsibilities"
+        },
+        "polarity": "positive",
+        "explicitness": "explicit",
+        "evidence_spans": [
+          {
+            "observation_id": "M03",
+            "excerpt": "I'm excited but a bit anxious about leading a team and taking on more strategic responsibilities"
+          }
+        ],
+        "extraction_confidence": 0.98,
+        "valid_from": null,
+        "valid_to": null
+      },
+      {
+        "local_id": "clm_8",
+        "subject_local_id": "ent_1",
+        "predicate": "requested_onboarding_strategy",
+        "object": {
+          "kind": "string",
+          "value": "30/60/90-day plan focused on listening, diagnosing, and acting"
+        },
+        "polarity": "positive",
+        "explicitness": "explicit",
+        "evidence_spans": [
+          {
+            "observation_id": "M04",
+            "excerpt": "create a 30/60/90-day plan focused on listening, diagnosing, and acting"
+          }
+        ],
+        "extraction_confidence": 0.98,
+        "valid_from": null,
+        "valid_to": null
+      },
+      {
+        "local_id": "clm_9",
+        "subject_local_id": "ent_1",
+        "predicate": "requested_first_month_actions",
+        "object": {
+          "kind": "string",
+          "value": "Hold 30\u201345 minute one-on-ones with each direct report to ask about their top three challenges and three strengths; Meet key clients or project leads to learn priorities; Review current project pipeline and financials at a glance; Identify one quick operational fix you can sign off on to show momentum; Schedule a team kickoff to set communication norms"
+        },
+        "polarity": "positive",
+        "explicitness": "explicit",
+        "evidence_spans": [
+          {
+            "observation_id": "M06",
+            "excerpt": "Here\u2019s a focused checklist for month one: 1) Hold 30\u201345 minute one-on-ones with each direct report to ask about their top three challenges and three strengths; 2) Meet key clients or project leads to learn priorities; 3) Review current project pipeline and financials at a glance; 4) Identify one quick operational fix you can sign off on to show momentum; 5) Schedule a team kickoff to set communication norms"
+          }
+        ],
+        "extraction_confidence": 0.98,
+        "valid_from": null,
+        "valid_to": null
+      },
+      {
+        "local_id": "clm_10",
+        "subject_local_id": "ent_1",
+        "predicate": "requested_meeting_questions",
+        "object": {
+          "kind": "string",
+          "value": "What one thing consumes your time that we could change? and What support would help you be more effective?"
+        },
+        "polarity": "positive",
+        "explicitness": "explicit",
+        "evidence_spans": [
+          {
+            "observation_id": "M08",
+            "excerpt": "For meeting phrasing, try: 'What one thing consumes your time that we could change?' and 'What support would help you be more effective?'"
+          }
+        ],
+        "extraction_confidence": 0.98,
+        "valid_from": null,
+        "valid_to": null
+      },
+      {
+        "local_id": "clm_11",
+        "subject_local_id": "ent_1",
+        "predicate": "requested_time_management_strategy",
+        "object": {
+          "kind": "string",
+          "value": "time-block your week: reserve dedicated strategic blocks (two to three longer sessions) and set recurring shorter blocks for admin. Delegate or create standard templates for recurring reports. Also introduce a weekly 15-minute team sync to triage urgent items so they don't siphon strategic time"
+        },
+        "polarity": "positive",
+        "explicitness": "explicit",
+        "evidence_spans": [
+          {
+            "observation_id": "M08",
+            "excerpt": "To balance admin and strategy, time-block your week: reserve dedicated strategic blocks (two to three longer sessions) and set recurring shorter blocks for admin. Delegate or create standard templates for recurring reports. Also introduce a weekly 15-minute team sync to triage urgent items so they don't siphon strategic time"
+          }
+        ],
+        "extraction_confidence": 0.98,
+        "valid_from": null,
+        "valid_to": null
+      },
+      {
+        "local_id": "clm_12",
+        "subject_local_id": "ent_1",
+        "predicate": "requested_financial_budgeting_approach",
+        "object": {
+          "kind": "string",
+          "value": "percentage-based approach using percentages of take-home rather than fixed amounts"
+        },
+        "polarity": "positive",
+        "explicitness": "explicit",
+        "evidence_spans": [
+          {
+            "observation_id": "M10",
+            "excerpt": "When pay is presented as a range, a percentage-based approach is safest. Build a budget using percentages of take-home rather than fixed amounts, then adjust when you know net pay"
+          }
+        ],
+        "extraction_confidence": 0.98,
+        "valid_from": null,
+        "valid_to": null
+      },
+      {
+        "local_id": "clm_13",
+        "subject_local_id": "ent_1",
+        "predicate": "requested_financial_budget_category_allocation",
+        "object": {
+          "kind": "string",
+          "value": "Essentials (housing, food, commute, utilities) 40\u201350%; Emergency savings 15\u201320%; Investments/retirement 10\u201315%; Taxes and social contributions set aside 10\u201315% (if not withheld automatically); Discretionary and professional development 10\u201315%"
+        },
+        "polarity": "positive",
+        "explicitness": "explicit",
+        "evidence_spans": [
+          {
+            "observation_id": "M12",
+            "excerpt": "Try this adaptable split: Essentials (housing, food, commute, utilities) 40\u201350%; Emergency savings 15\u201320%; Investments/retirement 10\u201315%; Taxes and social contributions set aside 10\u201315% (if not withheld automatically); Discretionary and professional development 10\u201315%"
+          }
+        ],
+        "extraction_confidence": 0.98,
+        "valid_from": null,
+        "valid_to": null
+      },
+      {
+        "local_id": "clm_14",
+        "subject_local_id": "ent_1",
+        "predicate": "requested_financial_budget_adjustment_strategy",
+        "object": {
+          "kind": "string",
+          "value": "If you're at the lower end of your pay range, lean toward 50% essentials and 15% savings; at the higher end shift toward 40% essentials and increase investments"
+        },
+        "polarity": "positive",
+        "explicitness": "explicit",
+        "evidence_spans": [
+          {
+            "observation_id": "M12",
+            "excerpt": "If you're at the lower end of your pay range, lean toward 50% essentials and 15% savings; at the higher end shift toward 40% essentials and increase investments"
+          }
+        ],
+        "extraction_confidence": 0.98,
+        "valid_from": null,
+        "valid_to": null
+      }
+    ],
+    "warnings": [],
+    "provider_notes": []
+  }
+}

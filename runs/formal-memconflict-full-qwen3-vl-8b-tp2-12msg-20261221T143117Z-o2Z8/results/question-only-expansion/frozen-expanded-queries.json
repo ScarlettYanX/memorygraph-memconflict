@@ -1,0 +1,99 @@
+{
+  "rules": [
+    [
+      "marital|relationship",
+      "marital status married wedding spouse divorce divorced single dating relationship partner"
+    ],
+    [
+      "career|employment",
+      "career situation job title position role employer company industry career work entrepreneur startup business"
+    ],
+    [
+      "company|employer",
+      "company employer workplace organization business startup firm"
+    ],
+    [
+      "job title",
+      "job title position role promotion senior junior"
+    ],
+    [
+      "social",
+      "social status friends hangout meet event party frequency alone"
+    ],
+    [
+      "health",
+      "health status sick illness diagnosis symptom doctor medication recovery exercise sleep"
+    ],
+    [
+      "work status",
+      "work status working job employed unemployed stopped quit layoff break"
+    ]
+  ],
+  "queries": [
+    {
+      "question": "Has their marital status changed recently?",
+      "rule": "marital|relationship",
+      "expanded": "marital status married wedding spouse divorce divorced single dating relationship partner"
+    },
+    {
+      "question": "How did their marital status change?",
+      "rule": "marital|relationship",
+      "expanded": "marital status married wedding spouse divorce divorced single dating relationship partner"
+    },
+    {
+      "question": "Did the user's marital status change recently?",
+      "rule": "marital|relationship",
+      "expanded": "marital status married wedding spouse divorce divorced single dating relationship partner"
+    },
+    {
+      "question": "How did their career situation change?",
+      "rule": "career|employment",
+      "expanded": "career situation job title position role employer company industry work entrepreneur startup business"
+    },
+    {
+      "question": "What changed about their company?",
+      "rule": "company|employer",
+      "expanded": "company employer workplace organization business startup firm"
+    },
+    {
+      "question": "What changed about their job title?",
+      "rule": "job title",
+      "expanded": "job title position role promotion senior junior"
+    },
+    {
+      "question": "Did the user's work status change recently?",
+      "rule": "work status",
+      "expanded": "work status working job employed unemployed stopped quit layoff break"
+    },
+    {
+      "question": "What changed in the user's work status?",
+      "rule": "work status",
+      "expanded": "work status working job employed unemployed stopped quit layoff break"
+    },
+    {
+      "question": "Did the user's health status change recently?",
+      "rule": "health",
+      "expanded": "health status sick illness diagnosis symptom doctor medication recovery exercise sleep"
+    },
+    {
+      "question": "What changed in the user's health status?",
+      "rule": "health",
+      "expanded": "health status sick illness diagnosis symptom doctor medication recovery exercise sleep"
+    },
+    {
+      "question": "Has the user's social status changed recently?",
+      "rule": "social",
+      "expanded": "social status friends hangout meet event party frequency alone"
+    },
+    {
+      "question": "How has the user's social status changed?",
+      "rule": "social",
+      "expanded": "social status friends hangout meet event party frequency alone"
+    }
+  ],
+  "rrf_weights": [
+    1,
+    1
+  ],
+  "rrf_k": 60
+}

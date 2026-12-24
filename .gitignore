@@ -1,0 +1,29 @@
+# 个人本地文档与配置（不上传）
+/local/
+
+# 归档的旧实验记录（不上传）
+/old/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# ---- runs：只保留正式运行的精简汇总，其余运行产物不入库 ----
+/runs/*
+!/runs/formal-memconflict-full-qwen3-vl-8b-tp2-12msg-20261221T143117Z-o2Z8/
+
+/runs/formal-*/units/
+/runs/formal-*/sample-records/
+/runs/formal-*/inputs/
+/runs/formal-*/traces/wire/
+/runs/formal-*/traces/by-case/
+/runs/formal-*/results/server-file-inventory.txt
+/runs/formal-*/results/resume-*/
+/runs/formal-*/logs/monitor.log
+/runs/formal-*/logs/*.pid
+/runs/formal-*/logs/*.lock
+/runs/formal-*/staging/llm_caller.log
+/runs/formal-*/staging/dsh-cli
+/runs/formal-*/staging/memorygraph
+/runs/formal-*/resume.sh
+/runs/formal-*/recover-gateway.sh

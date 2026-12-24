@@ -1,0 +1,47 @@
+{
+  "totals": {
+    "batches": 147,
+    "messages": 1686,
+    "committed_claims": 985,
+    "graph_claim_rows": 985,
+    "empty_extractions": 21
+  },
+  "sqlite": {
+    "persona-2e62aacf-70e2-3d5a-b6bd-6f9ad776893d": {
+      "quick_check": "ok",
+      "batches": 37,
+      "messages": 428,
+      "current_claim_rows": 262
+    },
+    "persona-3c2e5fe5-a0fc-7e3c-b05c-7104ad748705": {
+      "quick_check": "ok",
+      "batches": 37,
+      "messages": 428,
+      "current_claim_rows": 240
+    },
+    "persona-5a40c38b-61aa-afc0-1837-4367df2efbc1": {
+      "quick_check": "ok",
+      "batches": 5,
+      "messages": 60,
+      "current_claim_rows": 64
+    },
+    "persona-75b15745-6d32-726b-be79-d765808bbfe7": {
+      "quick_check": "ok",
+      "batches": 31,
+      "messages": 348,
+      "current_claim_rows": 200
+    },
+    "persona-9841f645-49ad-3de3-9010-cef938781102": {
+      "quick_check": "ok",
+      "batches": 31,
+      "messages": 350,
+      "current_claim_rows": 175
+    },
+    "persona-c2efaebe-0dd4-c0dc-23a5-7d713b14c99f": {
+      "quick_check": "ok",
+      "batches": 6,
+      "messages": 72,
+      "current_claim_rows": 44
+    }
+  }
+}

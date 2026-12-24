@@ -1,0 +1,492 @@
+[
+  {
+    "case": "formal12__p75b15745-6d32-726b-be79-d765808bbfe7__s3__Q_001",
+    "query": "Has their marital status changed recently?",
+    "source": "3:dialogue_turn_2:2",
+    "predicate": "married_person",
+    "candidate": [
+      [
+        123,
+        0.003910614525139664,
+        [
+          "vector"
+        ]
+      ]
+    ],
+    "pre_cutoff_rank": [
+      [
+        123,
+        0.003910614525139664
+      ]
+    ],
+    "visible": [
+      [
+        "active",
+        true
+      ]
+    ],
+    "native_observation_rank": null,
+    "large_budget_observation_rank": null,
+    "final_rank": null,
+    "top5_equal": true
+  },
+  {
+    "case": "formal12__p75b15745-6d32-726b-be79-d765808bbfe7__s3__Q_001",
+    "query": "married dating",
+    "source": "3:dialogue_turn_2:2",
+    "predicate": "married_person",
+    "candidate": [
+      [
+        2,
+        0.027419354838709678,
+        [
+          "fts",
+          "vector"
+        ]
+      ]
+    ],
+    "pre_cutoff_rank": [
+      [
+        2,
+        0.027419354838709678
+      ]
+    ],
+    "visible": [
+      [
+        "active",
+        true
+      ]
+    ],
+    "native_observation_rank": 2,
+    "large_budget_observation_rank": 2,
+    "final_rank": 2,
+    "top5_equal": false
+  },
+  {
+    "case": "formal12__p75b15745-6d32-726b-be79-d765808bbfe7__s3__Q_002",
+    "query": "How did their marital status change?",
+    "source": "3:dialogue_turn_2:2",
+    "predicate": "married_person",
+    "candidate": [],
+    "pre_cutoff_rank": [
+      [
+        149,
+        0.003365384615384615
+      ]
+    ],
+    "visible": [
+      [
+        "active",
+        true
+      ]
+    ],
+    "native_observation_rank": null,
+    "large_budget_observation_rank": null,
+    "final_rank": null,
+    "top5_equal": true
+  },
+  {
+    "case": "formal12__p75b15745-6d32-726b-be79-d765808bbfe7__s3__Q_002",
+    "query": "married dating",
+    "source": "3:dialogue_turn_2:2",
+    "predicate": "married_person",
+    "candidate": [
+      [
+        2,
+        0.027419354838709678,
+        [
+          "fts",
+          "vector"
+        ]
+      ]
+    ],
+    "pre_cutoff_rank": [
+      [
+        2,
+        0.027419354838709678
+      ]
+    ],
+    "visible": [
+      [
+        "active",
+        true
+      ]
+    ],
+    "native_observation_rank": 2,
+    "large_budget_observation_rank": 2,
+    "final_rank": 2,
+    "top5_equal": false
+  },
+  {
+    "case": "formal12__p9841f645-49ad-3de3-9010-cef938781102__s3__Q_001",
+    "query": "Did the user's marital status change recently?",
+    "source": "3:dialogue_turn_1:0",
+    "predicate": "current_relationship_status",
+    "candidate": [
+      [
+        23,
+        0.0192986301369863,
+        [
+          "fts",
+          "vector"
+        ]
+      ]
+    ],
+    "pre_cutoff_rank": [
+      [
+        23,
+        0.0192986301369863
+      ]
+    ],
+    "visible": [
+      [
+        "active",
+        true
+      ]
+    ],
+    "native_observation_rank": null,
+    "large_budget_observation_rank": 22,
+    "final_rank": null,
+    "top5_equal": true
+  },
+  {
+    "case": "formal12__p9841f645-49ad-3de3-9010-cef938781102__s3__Q_001",
+    "query": "dating single",
+    "source": "3:dialogue_turn_1:0",
+    "predicate": "current_relationship_status",
+    "candidate": [
+      [
+        5,
+        0.02599067599067599,
+        [
+          "fts",
+          "vector"
+        ]
+      ]
+    ],
+    "pre_cutoff_rank": [
+      [
+        5,
+        0.02599067599067599
+      ]
+    ],
+    "visible": [
+      [
+        "active",
+        true
+      ]
+    ],
+    "native_observation_rank": 5,
+    "large_budget_observation_rank": 5,
+    "final_rank": 5,
+    "top5_equal": false
+  },
+  {
+    "case": "formal12__p75b15745-6d32-726b-be79-d765808bbfe7__s3__Q_003",
+    "query": "How did their career situation change?",
+    "source": "3:dialogue_turn_3:4",
+    "predicate": "current_employment_status",
+    "candidate": [],
+    "pre_cutoff_rank": [
+      [
+        141,
+        0.003535353535353535
+      ]
+    ],
+    "visible": [
+      [
+        "active",
+        true
+      ]
+    ],
+    "native_observation_rank": null,
+    "large_budget_observation_rank": null,
+    "final_rank": null,
+    "top5_equal": true
+  },
+  {
+    "case": "formal12__p75b15745-6d32-726b-be79-d765808bbfe7__s3__Q_003",
+    "query": "How did their career situation change?",
+    "source": "3:dialogue_turn_4:6",
+    "predicate": "job_title",
+    "candidate": [
+      [
+        75,
+        0.0056,
+        [
+          "vector"
+        ]
+      ]
+    ],
+    "pre_cutoff_rank": [
+      [
+        75,
+        0.0056
+      ]
+    ],
+    "visible": [
+      [
+        "active",
+        true
+      ]
+    ],
+    "native_observation_rank": null,
+    "large_budget_observation_rank": null,
+    "final_rank": null,
+    "top5_equal": true
+  },
+  {
+    "case": "formal12__p75b15745-6d32-726b-be79-d765808bbfe7__s3__Q_003",
+    "query": "How did their career situation change?",
+    "source": "3:dialogue_turn_4:6",
+    "predicate": "industry",
+    "candidate": [
+      [
+        59,
+        0.006422018348623853,
+        [
+          "vector"
+        ]
+      ]
+    ],
+    "pre_cutoff_rank": [
+      [
+        59,
+        0.006422018348623853
+      ]
+    ],
+    "visible": [
+      [
+        "active",
+        true
+      ]
+    ],
+    "native_observation_rank": null,
+    "large_budget_observation_rank": null,
+    "final_rank": null,
+    "top5_equal": true
+  },
+  {
+    "case": "formal12__p75b15745-6d32-726b-be79-d765808bbfe7__s3__Q_003",
+    "query": "employment entrepreneur job title industry",
+    "source": "3:dialogue_turn_3:4",
+    "predicate": "current_employment_status",
+    "candidate": [
+      [
+        2,
+        0.027419354838709678,
+        [
+          "fts",
+          "vector"
+        ]
+      ]
+    ],
+    "pre_cutoff_rank": [
+      [
+        2,
+        0.027419354838709678
+      ]
+    ],
+    "visible": [
+      [
+        "active",
+        true
+      ]
+    ],
+    "native_observation_rank": 2,
+    "large_budget_observation_rank": 2,
+    "final_rank": 2,
+    "top5_equal": false
+  },
+  {
+    "case": "formal12__p75b15745-6d32-726b-be79-d765808bbfe7__s3__Q_003",
+    "query": "employment entrepreneur job title industry",
+    "source": "3:dialogue_turn_4:6",
+    "predicate": "job_title",
+    "candidate": [
+      [
+        1,
+        0.027868852459016394,
+        [
+          "fts",
+          "vector"
+        ]
+      ]
+    ],
+    "pre_cutoff_rank": [
+      [
+        1,
+        0.027868852459016394
+      ]
+    ],
+    "visible": [
+      [
+        "active",
+        true
+      ]
+    ],
+    "native_observation_rank": 1,
+    "large_budget_observation_rank": 1,
+    "final_rank": 1,
+    "top5_equal": false
+  },
+  {
+    "case": "formal12__p75b15745-6d32-726b-be79-d765808bbfe7__s3__Q_003",
+    "query": "employment entrepreneur job title industry",
+    "source": "3:dialogue_turn_4:6",
+    "predicate": "industry",
+    "candidate": [
+      [
+        4,
+        0.02673611111111111,
+        [
+          "fts",
+          "vector"
+        ]
+      ]
+    ],
+    "pre_cutoff_rank": [
+      [
+        4,
+        0.02673611111111111
+      ]
+    ],
+    "visible": [
+      [
+        "active",
+        true
+      ]
+    ],
+    "native_observation_rank": 1,
+    "large_budget_observation_rank": 1,
+    "final_rank": 1,
+    "top5_equal": false
+  },
+  {
+    "case": "formal12__p75b15745-6d32-726b-be79-d765808bbfe7__s3__Q_004",
+    "query": "What changed about their company?",
+    "source": "3:dialogue_turn_3:4",
+    "predicate": "current_employment_status",
+    "candidate": [
+      [
+        85,
+        0.0051094890510948905,
+        [
+          "vector"
+        ]
+      ]
+    ],
+    "pre_cutoff_rank": [
+      [
+        85,
+        0.0051094890510948905
+      ]
+    ],
+    "visible": [
+      [
+        "active",
+        true
+      ]
+    ],
+    "native_observation_rank": null,
+    "large_budget_observation_rank": null,
+    "final_rank": null,
+    "top5_equal": true
+  },
+  {
+    "case": "formal12__p75b15745-6d32-726b-be79-d765808bbfe7__s3__Q_004",
+    "query": "employer company entrepreneur",
+    "source": "3:dialogue_turn_3:4",
+    "predicate": "current_employment_status",
+    "candidate": [
+      [
+        2,
+        0.027419354838709678,
+        [
+          "fts",
+          "vector"
+        ]
+      ]
+    ],
+    "pre_cutoff_rank": [
+      [
+        2,
+        0.027419354838709678
+      ]
+    ],
+    "visible": [
+      [
+        "active",
+        true
+      ]
+    ],
+    "native_observation_rank": 2,
+    "large_budget_observation_rank": 2,
+    "final_rank": 2,
+    "top5_equal": false
+  },
+  {
+    "case": "formal12__p75b15745-6d32-726b-be79-d765808bbfe7__s3__Q_005",
+    "query": "What changed about their job title?",
+    "source": "3:dialogue_turn_4:6",
+    "predicate": "job_title",
+    "candidate": [
+      [
+        1,
+        0.027868852459016394,
+        [
+          "fts",
+          "vector"
+        ]
+      ]
+    ],
+    "pre_cutoff_rank": [
+      [
+        1,
+        0.027868852459016394
+      ]
+    ],
+    "visible": [
+      [
+        "active",
+        true
+      ]
+    ],
+    "native_observation_rank": 1,
+    "large_budget_observation_rank": 1,
+    "final_rank": 1,
+    "top5_equal": true
+  },
+  {
+    "case": "formal12__p75b15745-6d32-726b-be79-d765808bbfe7__s3__Q_005",
+    "query": "job title",
+    "source": "3:dialogue_turn_4:6",
+    "predicate": "job_title",
+    "candidate": [
+      [
+        1,
+        0.027868852459016394,
+        [
+          "fts",
+          "vector"
+        ]
+      ]
+    ],
+    "pre_cutoff_rank": [
+      [
+        1,
+        0.027868852459016394
+      ]
+    ],
+    "visible": [
+      [
+        "active",
+        true
+      ]
+    ],
+    "native_observation_rank": 1,
+    "large_budget_observation_rank": 1,
+    "final_rank": 1,
+    "top5_equal": false
+  }
+]

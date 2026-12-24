@@ -1,0 +1,2039 @@
+[
+  {
+    "case": "formal12__p75b15745-6d32-726b-be79-d765808bbfe7__s3__Q_001",
+    "group": "diagnosis",
+    "question": "Has their marital status changed recently?",
+    "expanded": "marital status married wedding spouse divorce divorced single dating relationship partner",
+    "targets": [
+      "3:dialogue_turn_2:2"
+    ],
+    "original": {
+      "query": "Has their marital status changed recently?",
+      "ranks": [
+        {
+          "source": "3:dialogue_turn_2:2",
+          "fusion": 123,
+          "top5": null
+        }
+      ],
+      "matches_archive": true,
+      "hits": [
+        [
+          "2:dialogue_turn_25:48",
+          "5d18a7c4-dfdc-4a9d-9302-c0f4ef6a3e92",
+          0.026262626262626262
+        ],
+        [
+          "2:dialogue_turn_32:62",
+          "bbf71c90-3c38-470f-873b-e95661ce657e",
+          0.024647595356550582
+        ],
+        [
+          "1:dialogue_turn_34:66",
+          "60dcfa7e-d9ec-499e-94df-4f1f50eafa7b",
+          0.024206349206349204
+        ],
+        [
+          "1:dialogue_turn_8:14",
+          "6ab325c2-8c55-4758-a417-5ee7d38831ee",
+          0.02328767123287671
+        ],
+        [
+          "2:dialogue_turn_20:38",
+          "846db0e3-f975-444d-9f92-8243154036dd",
+          0.022518241982012556
+        ]
+      ]
+    },
+    "stop": {
+      "query": "marital status",
+      "ranks": [
+        {
+          "source": "3:dialogue_turn_2:2",
+          "fusion": 166,
+          "top5": null
+        }
+      ],
+      "matches_archive": false,
+      "hits": [
+        [
+          "3:dialogue_turn_25:48",
+          "f6c20b87-1245-4d34-a658-cb0c23aaeed5",
+          0.02750455373406193
+        ],
+        [
+          "1:dialogue_turn_34:66",
+          "60dcfa7e-d9ec-499e-94df-4f1f50eafa7b",
+          0.027163338453661034
+        ],
+        [
+          "2:dialogue_turn_3:4",
+          "c00cad40-24d5-4174-b1c7-326ef3f3ee68",
+          0.026898263027295283
+        ],
+        [
+          "0:dialogue_turn_8:14",
+          "65ce76ad-9d6b-4f90-8952-bb0d603f6c9a",
+          0.02591911764705882
+        ],
+        [
+          "2:dialogue_turn_5:8",
+          "61d581d2-9bf8-4e79-98a5-2481d9ce864e",
+          0.025832376578645233
+        ]
+      ]
+    },
+    "A": {
+      "ranks": [
+        {
+          "source": "3:dialogue_turn_2:2",
+          "fusion": 3,
+          "top5": 3,
+          "native": 3,
+          "wide": 3,
+          "reason": "命中"
+        }
+      ],
+      "hits": [
+        [
+          "0:dialogue_turn_8:14",
+          "65ce76ad-9d6b-4f90-8952-bb0d603f6c9a",
+          0.027868852459016394
+        ],
+        [
+          "2:dialogue_turn_48:94",
+          "0d362132-5ae3-4070-ac23-4bb6db8cc589",
+          0.027066532258064515
+        ],
+        [
+          "3:dialogue_turn_2:2",
+          "c9a6a16d-aa34-494c-97ef-6bade051b6dc",
+          0.025832376578645233
+        ],
+        [
+          "3:dialogue_turn_25:48",
+          "f6c20b87-1245-4d34-a658-cb0c23aaeed5",
+          0.025783076203833567
+        ],
+        [
+          "3:dialogue_turn_21:40",
+          "6010733a-f13b-4890-90fe-880cb44f9181",
+          0.024599358974358974
+        ]
+      ]
+    },
+    "B": {
+      "ranks": [
+        {
+          "source": "3:dialogue_turn_2:2",
+          "fusion": 23,
+          "top5": null,
+          "native": null,
+          "wide": 21,
+          "reason": "前五之外"
+        }
+      ],
+      "hits": [
+        [
+          "0:dialogue_turn_8:14",
+          "65ce76ad-9d6b-4f90-8952-bb0d603f6c9a",
+          0.03131881575727918
+        ],
+        [
+          "2:dialogue_turn_48:94",
+          "0d362132-5ae3-4070-ac23-4bb6db8cc589",
+          0.03128054740957967
+        ],
+        [
+          "1:dialogue_turn_34:66",
+          "60dcfa7e-d9ec-499e-94df-4f1f50eafa7b",
+          0.03057889822595705
+        ],
+        [
+          "3:dialogue_turn_25:48",
+          "f6c20b87-1245-4d34-a658-cb0c23aaeed5",
+          0.029910714285714284
+        ],
+        [
+          "2:dialogue_turn_5:8",
+          "61d581d2-9bf8-4e79-98a5-2481d9ce864e",
+          0.028594771241830064
+        ]
+      ]
+    }
+  },
+  {
+    "case": "formal12__p75b15745-6d32-726b-be79-d765808bbfe7__s3__Q_002",
+    "group": "diagnosis",
+    "question": "How did their marital status change?",
+    "expanded": "marital status married wedding spouse divorce divorced single dating relationship partner",
+    "targets": [
+      "3:dialogue_turn_2:2"
+    ],
+    "original": {
+      "query": "How did their marital status change?",
+      "ranks": [
+        {
+          "source": "3:dialogue_turn_2:2",
+          "fusion": 149,
+          "top5": null
+        }
+      ],
+      "matches_archive": true,
+      "hits": [
+        [
+          "3:dialogue_turn_31:60",
+          "cef6522c-9b32-47e9-aae6-82cbda68deca",
+          0.02768376520359598
+        ],
+        [
+          "2:dialogue_turn_3:4",
+          "c00cad40-24d5-4174-b1c7-326ef3f3ee68",
+          0.026072761194029848
+        ],
+        [
+          "1:dialogue_turn_34:66",
+          "60dcfa7e-d9ec-499e-94df-4f1f50eafa7b",
+          0.025384615384615387
+        ],
+        [
+          "0:dialogue_turn_8:14",
+          "65ce76ad-9d6b-4f90-8952-bb0d603f6c9a",
+          0.024610974610974612
+        ],
+        [
+          "2:dialogue_turn_5:8",
+          "61d581d2-9bf8-4e79-98a5-2481d9ce864e",
+          0.024514414230218766
+        ]
+      ]
+    },
+    "stop": {
+      "query": "marital status",
+      "ranks": [
+        {
+          "source": "3:dialogue_turn_2:2",
+          "fusion": 166,
+          "top5": null
+        }
+      ],
+      "matches_archive": false,
+      "hits": [
+        [
+          "3:dialogue_turn_25:48",
+          "f6c20b87-1245-4d34-a658-cb0c23aaeed5",
+          0.02750455373406193
+        ],
+        [
+          "1:dialogue_turn_34:66",
+          "60dcfa7e-d9ec-499e-94df-4f1f50eafa7b",
+          0.027163338453661034
+        ],
+        [
+          "2:dialogue_turn_3:4",
+          "c00cad40-24d5-4174-b1c7-326ef3f3ee68",
+          0.026898263027295283
+        ],
+        [
+          "0:dialogue_turn_8:14",
+          "65ce76ad-9d6b-4f90-8952-bb0d603f6c9a",
+          0.02591911764705882
+        ],
+        [
+          "2:dialogue_turn_5:8",
+          "61d581d2-9bf8-4e79-98a5-2481d9ce864e",
+          0.025832376578645233
+        ]
+      ]
+    },
+    "A": {
+      "ranks": [
+        {
+          "source": "3:dialogue_turn_2:2",
+          "fusion": 3,
+          "top5": 3,
+          "native": 3,
+          "wide": 3,
+          "reason": "命中"
+        }
+      ],
+      "hits": [
+        [
+          "0:dialogue_turn_8:14",
+          "65ce76ad-9d6b-4f90-8952-bb0d603f6c9a",
+          0.027868852459016394
+        ],
+        [
+          "2:dialogue_turn_48:94",
+          "0d362132-5ae3-4070-ac23-4bb6db8cc589",
+          0.027066532258064515
+        ],
+        [
+          "3:dialogue_turn_2:2",
+          "c9a6a16d-aa34-494c-97ef-6bade051b6dc",
+          0.025832376578645233
+        ],
+        [
+          "3:dialogue_turn_25:48",
+          "f6c20b87-1245-4d34-a658-cb0c23aaeed5",
+          0.025783076203833567
+        ],
+        [
+          "3:dialogue_turn_21:40",
+          "6010733a-f13b-4890-90fe-880cb44f9181",
+          0.024599358974358974
+        ]
+      ]
+    },
+    "B": {
+      "ranks": [
+        {
+          "source": "3:dialogue_turn_2:2",
+          "fusion": 53,
+          "top5": null,
+          "native": null,
+          "wide": 48,
+          "reason": "前五之外"
+        }
+      ],
+      "hits": [
+        [
+          "0:dialogue_turn_8:14",
+          "65ce76ad-9d6b-4f90-8952-bb0d603f6c9a",
+          0.03177805800756621
+        ],
+        [
+          "2:dialogue_turn_48:94",
+          "0d362132-5ae3-4070-ac23-4bb6db8cc589",
+          0.0304147465437788
+        ],
+        [
+          "1:dialogue_turn_34:66",
+          "60dcfa7e-d9ec-499e-94df-4f1f50eafa7b",
+          0.030330882352941176
+        ],
+        [
+          "2:dialogue_turn_5:8",
+          "61d581d2-9bf8-4e79-98a5-2481d9ce864e",
+          0.02904040404040404
+        ],
+        [
+          "2:dialogue_turn_3:4",
+          "c00cad40-24d5-4174-b1c7-326ef3f3ee68",
+          0.028531243721117136
+        ]
+      ]
+    }
+  },
+  {
+    "case": "formal12__p9841f645-49ad-3de3-9010-cef938781102__s3__Q_001",
+    "group": "diagnosis",
+    "question": "Did the user's marital status change recently?",
+    "expanded": "marital status married wedding spouse divorce divorced single dating relationship partner",
+    "targets": [
+      "3:dialogue_turn_1:0"
+    ],
+    "original": {
+      "query": "Did the user's marital status change recently?",
+      "ranks": [
+        {
+          "source": "3:dialogue_turn_1:0",
+          "fusion": 23,
+          "top5": null
+        }
+      ],
+      "matches_archive": true,
+      "hits": [
+        [
+          "3:dialogue_turn_7:12",
+          "afad5bf9-bb85-49a4-8bb2-1d75f45cdbab",
+          0.027100409836065573
+        ],
+        [
+          "1:dialogue_turn_13:24",
+          "4798eb17-1b4f-4d02-b5ec-586462171270",
+          0.025367801597309794
+        ],
+        [
+          "3:dialogue_turn_16:30",
+          "033a7ca6-1291-4048-bc15-171266e65b20",
+          0.023595727848101267
+        ],
+        [
+          "1:dialogue_turn_17:32",
+          "313412d2-91d1-4a74-8c32-d511d1bcf2a9",
+          0.023160667251975416
+        ],
+        [
+          "0:dialogue_turn_1:0",
+          "2309d722-0d03-4f71-9bba-b4d57d3609e6",
+          0.023076923076923078
+        ]
+      ]
+    },
+    "stop": {
+      "query": "marital status",
+      "ranks": [
+        {
+          "source": "3:dialogue_turn_1:0",
+          "fusion": 6,
+          "top5": 5
+        }
+      ],
+      "matches_archive": false,
+      "hits": [
+        [
+          "2:dialogue_turn_1:0",
+          "2216f649-a187-4728-9b66-d9b8b436dcb2",
+          0.02733094262295082
+        ],
+        [
+          "1:dialogue_turn_1:0",
+          "78801c2d-a2d2-4093-95b5-ba54ead13701",
+          0.026898263027295283
+        ],
+        [
+          "0:dialogue_turn_6:10",
+          "4ba60e11-bfd5-4986-9435-027a03855497",
+          0.02632077706704572
+        ],
+        [
+          "1:dialogue_turn_6:10",
+          "dc150f1c-a491-41ba-88c0-445fb9023c4a",
+          0.025106837606837608
+        ],
+        [
+          "3:dialogue_turn_1:0",
+          "241aba92-d335-4739-a7bf-b6d41c6d3c59",
+          0.025010670081092617
+        ]
+      ]
+    },
+    "A": {
+      "ranks": [
+        {
+          "source": "3:dialogue_turn_1:0",
+          "fusion": 2,
+          "top5": 2,
+          "native": 2,
+          "wide": 2,
+          "reason": "命中"
+        }
+      ],
+      "hits": [
+        [
+          "2:dialogue_turn_1:0",
+          "2216f649-a187-4728-9b66-d9b8b436dcb2",
+          0.027868852459016394
+        ],
+        [
+          "3:dialogue_turn_1:0",
+          "241aba92-d335-4739-a7bf-b6d41c6d3c59",
+          0.027419354838709678
+        ],
+        [
+          "2:dialogue_turn_7:12",
+          "dc968dc6-31ae-48da-89a4-b553bcabdbdc",
+          0.02681051587301587
+        ],
+        [
+          "2:dialogue_turn_22:42",
+          "e0f1755b-eb87-49c6-87b3-3f8ae2b8c076",
+          0.02519561815336463
+        ],
+        [
+          "3:dialogue_turn_48:94",
+          "c4354803-c9dd-40c5-94df-58db0c50671f",
+          0.024336650082918736
+        ]
+      ]
+    },
+    "B": {
+      "ranks": [
+        {
+          "source": "3:dialogue_turn_1:0",
+          "fusion": 2,
+          "top5": 2,
+          "native": 2,
+          "wide": 2,
+          "reason": "命中"
+        }
+      ],
+      "hits": [
+        [
+          "2:dialogue_turn_1:0",
+          "2216f649-a187-4728-9b66-d9b8b436dcb2",
+          0.02938045560996381
+        ],
+        [
+          "3:dialogue_turn_1:0",
+          "241aba92-d335-4739-a7bf-b6d41c6d3c59",
+          0.028177225029148854
+        ],
+        [
+          "0:dialogue_turn_1:0",
+          "2309d722-0d03-4f71-9bba-b4d57d3609e6",
+          0.027809742999616416
+        ],
+        [
+          "1:dialogue_turn_1:0",
+          "78801c2d-a2d2-4093-95b5-ba54ead13701",
+          0.026515151515151516
+        ],
+        [
+          "0:dialogue_turn_6:10",
+          "4ba60e11-bfd5-4986-9435-027a03855497",
+          0.026333789329685362
+        ]
+      ]
+    }
+  },
+  {
+    "case": "formal12__p75b15745-6d32-726b-be79-d765808bbfe7__s3__Q_003",
+    "group": "diagnosis",
+    "question": "How did their career situation change?",
+    "expanded": "career situation job title position role employer company industry work entrepreneur startup business",
+    "targets": [
+      "3:dialogue_turn_3:4",
+      "3:dialogue_turn_4:6"
+    ],
+    "original": {
+      "query": "How did their career situation change?",
+      "ranks": [
+        {
+          "source": "3:dialogue_turn_3:4",
+          "fusion": 141,
+          "top5": null
+        },
+        {
+          "source": "3:dialogue_turn_4:6",
+          "fusion": 59,
+          "top5": null
+        }
+      ],
+      "matches_archive": true,
+      "hits": [
+        [
+          "0:dialogue_turn_20:38",
+          "f370ef53-7767-462f-bca1-e019a9abbc33",
+          0.027868852459016394
+        ],
+        [
+          "3:dialogue_turn_31:60",
+          "cef6522c-9b32-47e9-aae6-82cbda68deca",
+          0.027240143369175625
+        ],
+        [
+          "0:dialogue_turn_11:20",
+          "04a85ba8-6846-48d0-902a-62520a2c75f8",
+          0.02621569571497352
+        ],
+        [
+          "3:dialogue_turn_19:36",
+          "a36c1f17-a4a8-4327-9809-26f26a541a8c",
+          0.024690567648314128
+        ],
+        [
+          "2:dialogue_turn_36:70",
+          "de138c66-e955-446c-8b06-f1dde1d3a305",
+          0.024294923448831586
+        ]
+      ]
+    },
+    "stop": {
+      "query": "career situation",
+      "ranks": [
+        {
+          "source": "3:dialogue_turn_3:4",
+          "fusion": 149,
+          "top5": null
+        },
+        {
+          "source": "3:dialogue_turn_4:6",
+          "fusion": 54,
+          "top5": null
+        }
+      ],
+      "matches_archive": false,
+      "hits": [
+        [
+          "0:dialogue_turn_20:38",
+          "f370ef53-7767-462f-bca1-e019a9abbc33",
+          0.02750455373406193
+        ],
+        [
+          "0:dialogue_turn_11:20",
+          "9178b0d4-3453-4f92-a18b-e791f403b005",
+          0.027419354838709678
+        ],
+        [
+          "0:dialogue_turn_3:4",
+          "6337c9e6-f89d-4895-bf39-e784c3e3a863",
+          0.021988636363636363
+        ],
+        [
+          "0:dialogue_turn_4:6",
+          "f685af55-4bed-47f9-930a-b77b0f04e43c",
+          0.020389144905273937
+        ],
+        [
+          "2:dialogue_turn_5:8",
+          "421f0cff-4160-4d98-b55a-03d38f0b42e4",
+          0.011475409836065573
+        ]
+      ]
+    },
+    "A": {
+      "ranks": [
+        {
+          "source": "3:dialogue_turn_3:4",
+          "fusion": 8,
+          "top5": null,
+          "native": 6,
+          "wide": 6,
+          "reason": "前五之外"
+        },
+        {
+          "source": "3:dialogue_turn_4:6",
+          "fusion": 1,
+          "top5": 1,
+          "native": 1,
+          "wide": 1,
+          "reason": "命中"
+        }
+      ],
+      "hits": [
+        [
+          "3:dialogue_turn_4:6",
+          "aad31e45-39c5-4880-85bd-9742cc832267",
+          0.027348425709081445
+        ],
+        [
+          "0:dialogue_turn_2:2",
+          "0d3487ec-281e-4ad4-93c8-6aabcb6035bb",
+          0.026999503229011425
+        ],
+        [
+          "3:dialogue_turn_36:70",
+          "2d877fd0-be0b-4117-ba8f-51868c955c87",
+          0.02673611111111111
+        ],
+        [
+          "1:dialogue_turn_8:14",
+          "469663ab-9d9d-4276-ab9a-64d4b4fa89bf",
+          0.02435190855276587
+        ],
+        [
+          "3:dialogue_turn_5:8",
+          "9fd6f243-ee5f-4cf0-8f20-a4e8d16eaec7",
+          0.024016282225237447
+        ]
+      ]
+    },
+    "B": {
+      "ranks": [
+        {
+          "source": "3:dialogue_turn_3:4",
+          "fusion": 66,
+          "top5": null,
+          "native": null,
+          "wide": 52,
+          "reason": "前五之外"
+        },
+        {
+          "source": "3:dialogue_turn_4:6",
+          "fusion": 8,
+          "top5": null,
+          "native": 7,
+          "wide": 7,
+          "reason": "前五之外"
+        }
+      ],
+      "hits": [
+        [
+          "0:dialogue_turn_20:38",
+          "f370ef53-7767-462f-bca1-e019a9abbc33",
+          0.03047794966520434
+        ],
+        [
+          "0:dialogue_turn_11:20",
+          "9178b0d4-3453-4f92-a18b-e791f403b005",
+          0.029083245521601686
+        ],
+        [
+          "3:dialogue_turn_36:70",
+          "2d877fd0-be0b-4117-ba8f-51868c955c87",
+          0.025676937441643323
+        ],
+        [
+          "0:dialogue_turn_4:6",
+          "f685af55-4bed-47f9-930a-b77b0f04e43c",
+          0.02564935064935065
+        ],
+        [
+          "0:dialogue_turn_3:4",
+          "6337c9e6-f89d-4895-bf39-e784c3e3a863",
+          0.025481764612199396
+        ]
+      ]
+    }
+  },
+  {
+    "case": "formal12__p75b15745-6d32-726b-be79-d765808bbfe7__s3__Q_004",
+    "group": "diagnosis",
+    "question": "What changed about their company?",
+    "expanded": "company employer workplace organization business startup firm",
+    "targets": [
+      "3:dialogue_turn_3:4"
+    ],
+    "original": {
+      "query": "What changed about their company?",
+      "ranks": [
+        {
+          "source": "3:dialogue_turn_3:4",
+          "fusion": 85,
+          "top5": null
+        }
+      ],
+      "matches_archive": true,
+      "hits": [
+        [
+          "2:dialogue_turn_32:62",
+          "9be4f8f5-1ccd-47a7-9e59-d24933ad2315",
+          0.027868852459016394
+        ],
+        [
+          "1:dialogue_turn_36:70",
+          "171fccf3-a613-44e4-9580-aa4c9836d175",
+          0.025769927536231883
+        ],
+        [
+          "1:dialogue_turn_10:18",
+          "d5527366-197c-4492-b83d-9545866625d9",
+          0.02521949078138718
+        ],
+        [
+          "1:dialogue_turn_35:68",
+          "e325ad64-2dc6-40aa-879a-e44eb1bff216",
+          0.024873737373737374
+        ],
+        [
+          "1:dialogue_turn_9:16",
+          "d7282c34-48a9-4a83-b670-814333f50681",
+          0.024467860906217068
+        ]
+      ]
+    },
+    "stop": {
+      "query": "company",
+      "ranks": [
+        {
+          "source": "3:dialogue_turn_3:4",
+          "fusion": 86,
+          "top5": null
+        }
+      ],
+      "matches_archive": false,
+      "hits": [
+        [
+          "1:dialogue_turn_8:14",
+          "0de5d350-91c7-41d4-8483-ddc582c85168",
+          0.02760444209413009
+        ],
+        [
+          "0:dialogue_turn_2:2",
+          "994b6256-a41a-4236-aaee-9bd6db90f871",
+          0.02750455373406193
+        ],
+        [
+          "3:dialogue_turn_4:6",
+          "67c209eb-ca19-4ccc-a675-543485f943e3",
+          0.027163338453661034
+        ],
+        [
+          "0:dialogue_turn_33:64",
+          "a42f31e3-45b2-41ed-9f19-81a4f8367d97",
+          0.0109375
+        ],
+        [
+          "2:dialogue_turn_9:16",
+          "ecc21397-2e7e-46cf-afd7-2e16bb6b6bbe",
+          0.010769230769230769
+        ]
+      ]
+    },
+    "A": {
+      "ranks": [
+        {
+          "source": "3:dialogue_turn_3:4",
+          "fusion": 13,
+          "top5": null,
+          "native": null,
+          "wide": 11,
+          "reason": "前五之外"
+        }
+      ],
+      "hits": [
+        [
+          "0:dialogue_turn_2:2",
+          "994b6256-a41a-4236-aaee-9bd6db90f871",
+          0.027868852459016394
+        ],
+        [
+          "3:dialogue_turn_5:8",
+          "9fd6f243-ee5f-4cf0-8f20-a4e8d16eaec7",
+          0.027419354838709678
+        ],
+        [
+          "3:dialogue_turn_14:26",
+          "253bed4b-557f-4953-bc01-54c1eaddedf2",
+          0.026153846153846153
+        ],
+        [
+          "3:dialogue_turn_7:12",
+          "ed2d98bc-641e-40cb-9e86-58de87e859fe",
+          0.025625000000000002
+        ],
+        [
+          "3:dialogue_turn_34:66",
+          "d9722659-5c51-4135-822f-8c767386fac7",
+          0.025531433740388965
+        ]
+      ]
+    },
+    "B": {
+      "ranks": [
+        {
+          "source": "3:dialogue_turn_3:4",
+          "fusion": 23,
+          "top5": null,
+          "native": null,
+          "wide": 21,
+          "reason": "前五之外"
+        }
+      ],
+      "hits": [
+        [
+          "0:dialogue_turn_2:2",
+          "994b6256-a41a-4236-aaee-9bd6db90f871",
+          0.031544957774465976
+        ],
+        [
+          "3:dialogue_turn_14:26",
+          "253bed4b-557f-4953-bc01-54c1eaddedf2",
+          0.03057889822595705
+        ],
+        [
+          "1:dialogue_turn_8:14",
+          "0de5d350-91c7-41d4-8483-ddc582c85168",
+          0.029418126757516764
+        ],
+        [
+          "3:dialogue_turn_4:6",
+          "67c209eb-ca19-4ccc-a675-543485f943e3",
+          0.02857142857142857
+        ],
+        [
+          "3:dialogue_turn_36:70",
+          "2d877fd0-be0b-4117-ba8f-51868c955c87",
+          0.027651515151515153
+        ]
+      ]
+    }
+  },
+  {
+    "case": "formal12__p75b15745-6d32-726b-be79-d765808bbfe7__s3__Q_005",
+    "group": "diagnosis",
+    "question": "What changed about their job title?",
+    "expanded": "job title position role promotion senior junior",
+    "targets": [
+      "3:dialogue_turn_4:6"
+    ],
+    "original": {
+      "query": "What changed about their job title?",
+      "ranks": [
+        {
+          "source": "3:dialogue_turn_4:6",
+          "fusion": 1,
+          "top5": 1
+        }
+      ],
+      "matches_archive": true,
+      "hits": [
+        [
+          "3:dialogue_turn_4:6",
+          "aad31e45-39c5-4880-85bd-9742cc832267",
+          0.027868852459016394
+        ],
+        [
+          "2:dialogue_turn_32:62",
+          "9be4f8f5-1ccd-47a7-9e59-d24933ad2315",
+          0.027163338453661034
+        ],
+        [
+          "0:dialogue_turn_2:2",
+          "0d3487ec-281e-4ad4-93c8-6aabcb6035bb",
+          0.02673509286412512
+        ],
+        [
+          "1:dialogue_turn_36:70",
+          "171fccf3-a613-44e4-9580-aa4c9836d175",
+          0.025151515151515154
+        ],
+        [
+          "1:dialogue_turn_10:18",
+          "d5527366-197c-4492-b83d-9545866625d9",
+          0.02485080988917306
+        ]
+      ]
+    },
+    "stop": {
+      "query": "job title",
+      "ranks": [
+        {
+          "source": "3:dialogue_turn_4:6",
+          "fusion": 1,
+          "top5": 1
+        }
+      ],
+      "matches_archive": false,
+      "hits": [
+        [
+          "3:dialogue_turn_4:6",
+          "aad31e45-39c5-4880-85bd-9742cc832267",
+          0.027868852459016394
+        ],
+        [
+          "0:dialogue_turn_2:2",
+          "0d3487ec-281e-4ad4-93c8-6aabcb6035bb",
+          0.027419354838709678
+        ],
+        [
+          "0:dialogue_turn_3:4",
+          "e03b5960-649a-4094-b319-81a423eae534",
+          0.026984126984126982
+        ],
+        [
+          "1:dialogue_turn_8:14",
+          "0de5d350-91c7-41d4-8483-ddc582c85168",
+          0.0109375
+        ],
+        [
+          "2:dialogue_turn_34:66",
+          "01f0425b-1933-4180-a411-92922ff1a494",
+          0.010769230769230769
+        ]
+      ]
+    },
+    "A": {
+      "ranks": [
+        {
+          "source": "3:dialogue_turn_4:6",
+          "fusion": 1,
+          "top5": 1,
+          "native": 1,
+          "wide": 1,
+          "reason": "命中"
+        }
+      ],
+      "hits": [
+        [
+          "3:dialogue_turn_4:6",
+          "aad31e45-39c5-4880-85bd-9742cc832267",
+          0.027868852459016394
+        ],
+        [
+          "0:dialogue_turn_2:2",
+          "0d3487ec-281e-4ad4-93c8-6aabcb6035bb",
+          0.027419354838709678
+        ],
+        [
+          "0:dialogue_turn_15:28",
+          "0b43199c-f820-4e11-9421-9e1987404e5b",
+          0.02681051587301587
+        ],
+        [
+          "0:dialogue_turn_8:14",
+          "a772dd4d-82aa-4ea9-a90d-b2c3b5e4e019",
+          0.025832376578645233
+        ],
+        [
+          "3:dialogue_turn_36:70",
+          "2d877fd0-be0b-4117-ba8f-51868c955c87",
+          0.025484154929577466
+        ]
+      ]
+    },
+    "B": {
+      "ranks": [
+        {
+          "source": "3:dialogue_turn_4:6",
+          "fusion": 1,
+          "top5": 1,
+          "native": 1,
+          "wide": 1,
+          "reason": "命中"
+        }
+      ],
+      "hits": [
+        [
+          "3:dialogue_turn_4:6",
+          "aad31e45-39c5-4880-85bd-9742cc832267",
+          0.03278688524590164
+        ],
+        [
+          "0:dialogue_turn_2:2",
+          "0d3487ec-281e-4ad4-93c8-6aabcb6035bb",
+          0.03200204813108039
+        ],
+        [
+          "1:dialogue_turn_36:70",
+          "171fccf3-a613-44e4-9580-aa4c9836d175",
+          0.028958333333333336
+        ],
+        [
+          "3:dialogue_turn_36:70",
+          "2d877fd0-be0b-4117-ba8f-51868c955c87",
+          0.028205128205128206
+        ],
+        [
+          "0:dialogue_turn_10:18",
+          "043e08bc-bcaf-480f-9154-3daff2899e22",
+          0.02797339593114241
+        ]
+      ]
+    }
+  },
+  {
+    "case": "formal12__p75b15745-6d32-726b-be79-d765808bbfe7__s4__Q_001",
+    "group": "holdout",
+    "question": "Did the user's work status change recently?",
+    "expanded": "work status working job employed unemployed stopped quit layoff break",
+    "targets": [
+      "4:dialogue_turn_1:0",
+      "4:dialogue_turn_2:2"
+    ],
+    "original": {
+      "query": "Did the user's work status change recently?",
+      "ranks": [
+        {
+          "source": "4:dialogue_turn_1:0",
+          "fusion": 14,
+          "top5": null
+        },
+        {
+          "source": "4:dialogue_turn_2:2",
+          "fusion": 26,
+          "top5": null
+        }
+      ],
+      "matches_archive": true,
+      "hits": [
+        [
+          "3:dialogue_turn_31:60",
+          "cef6522c-9b32-47e9-aae6-82cbda68deca",
+          0.024958333333333332
+        ],
+        [
+          "1:dialogue_turn_2:2",
+          "448dd046-4150-4a76-9c9a-1c2c26609094",
+          0.02392712550607287
+        ],
+        [
+          "4:dialogue_turn_6:10",
+          "f43a920c-33e3-40ff-8a90-1619548fb067",
+          0.022294372294372294
+        ],
+        [
+          "2:dialogue_turn_3:4",
+          "c00cad40-24d5-4174-b1c7-326ef3f3ee68",
+          0.022270531400966184
+        ],
+        [
+          "3:dialogue_turn_25:48",
+          "f6c20b87-1245-4d34-a658-cb0c23aaeed5",
+          0.022269383135257496
+        ]
+      ]
+    },
+    "stop": {
+      "query": "work status",
+      "ranks": [
+        {
+          "source": "4:dialogue_turn_1:0",
+          "fusion": 2,
+          "top5": 2
+        },
+        {
+          "source": "4:dialogue_turn_2:2",
+          "fusion": 18,
+          "top5": null
+        }
+      ],
+      "matches_archive": false,
+      "hits": [
+        [
+          "3:dialogue_turn_25:48",
+          "f6c20b87-1245-4d34-a658-cb0c23aaeed5",
+          0.027868852459016394
+        ],
+        [
+          "4:dialogue_turn_1:0",
+          "184c6621-23f4-4b44-b8f8-ab13f895191a",
+          0.027419354838709678
+        ],
+        [
+          "1:dialogue_turn_34:66",
+          "60dcfa7e-d9ec-499e-94df-4f1f50eafa7b",
+          0.026984126984126982
+        ],
+        [
+          "2:dialogue_turn_3:4",
+          "c00cad40-24d5-4174-b1c7-326ef3f3ee68",
+          0.025484154929577466
+        ],
+        [
+          "1:dialogue_turn_2:2",
+          "fb960fdb-05e3-4f7b-b2bc-4ade0ded921a",
+          0.025430253623188404
+        ]
+      ]
+    },
+    "A": {
+      "ranks": [
+        {
+          "source": "4:dialogue_turn_1:0",
+          "fusion": 3,
+          "top5": 3,
+          "native": 3,
+          "wide": 3,
+          "reason": "命中"
+        },
+        {
+          "source": "4:dialogue_turn_2:2",
+          "fusion": 1,
+          "top5": 1,
+          "native": 1,
+          "wide": 1,
+          "reason": "命中"
+        }
+      ],
+      "hits": [
+        [
+          "4:dialogue_turn_2:2",
+          "77580dcd-b1e3-41c3-aee6-245d73f8931b",
+          0.027868852459016394
+        ],
+        [
+          "3:dialogue_turn_25:48",
+          "f6c20b87-1245-4d34-a658-cb0c23aaeed5",
+          0.027163338453661034
+        ],
+        [
+          "4:dialogue_turn_1:0",
+          "184c6621-23f4-4b44-b8f8-ab13f895191a",
+          0.02673611111111111
+        ],
+        [
+          "1:dialogue_turn_34:66",
+          "60dcfa7e-d9ec-499e-94df-4f1f50eafa7b",
+          0.026322115384615385
+        ],
+        [
+          "0:dialogue_turn_2:2",
+          "0d3487ec-281e-4ad4-93c8-6aabcb6035bb",
+          0.025588491717523976
+        ]
+      ]
+    },
+    "B": {
+      "ranks": [
+        {
+          "source": "4:dialogue_turn_1:0",
+          "fusion": 3,
+          "top5": 3,
+          "native": 3,
+          "wide": 3,
+          "reason": "命中"
+        },
+        {
+          "source": "4:dialogue_turn_2:2",
+          "fusion": 8,
+          "top5": null,
+          "native": 7,
+          "wide": 7,
+          "reason": "前五之外"
+        }
+      ],
+      "hits": [
+        [
+          "3:dialogue_turn_25:48",
+          "f6c20b87-1245-4d34-a658-cb0c23aaeed5",
+          0.03128054740957967
+        ],
+        [
+          "2:dialogue_turn_3:4",
+          "c00cad40-24d5-4174-b1c7-326ef3f3ee68",
+          0.02967032967032967
+        ],
+        [
+          "4:dialogue_turn_1:0",
+          "184c6621-23f4-4b44-b8f8-ab13f895191a",
+          0.029386529386529386
+        ],
+        [
+          "1:dialogue_turn_2:2",
+          "4a222307-6750-4b08-9678-83ea914c2c07",
+          0.029206349206349208
+        ],
+        [
+          "1:dialogue_turn_34:66",
+          "60dcfa7e-d9ec-499e-94df-4f1f50eafa7b",
+          0.028283227848101264
+        ]
+      ]
+    }
+  },
+  {
+    "case": "formal12__p75b15745-6d32-726b-be79-d765808bbfe7__s4__Q_002",
+    "group": "holdout",
+    "question": "What changed in the user's work status?",
+    "expanded": "work status working job employed unemployed stopped quit layoff break",
+    "targets": [
+      "4:dialogue_turn_1:0",
+      "4:dialogue_turn_2:2"
+    ],
+    "original": {
+      "query": "What changed in the user's work status?",
+      "ranks": [
+        {
+          "source": "4:dialogue_turn_1:0",
+          "fusion": 2,
+          "top5": 2
+        },
+        {
+          "source": "4:dialogue_turn_2:2",
+          "fusion": 39,
+          "top5": null
+        }
+      ],
+      "matches_archive": true,
+      "hits": [
+        [
+          "3:dialogue_turn_25:48",
+          "f6c20b87-1245-4d34-a658-cb0c23aaeed5",
+          0.027419354838709678
+        ],
+        [
+          "4:dialogue_turn_1:0",
+          "184c6621-23f4-4b44-b8f8-ab13f895191a",
+          0.026017943409247755
+        ],
+        [
+          "1:dialogue_turn_34:66",
+          "60dcfa7e-d9ec-499e-94df-4f1f50eafa7b",
+          0.02598248371884123
+        ],
+        [
+          "4:dialogue_turn_31:60",
+          "eff7fdb4-390b-4083-9e76-471f58c9f4a6",
+          0.025347222222222222
+        ],
+        [
+          "1:dialogue_turn_6:10",
+          "c98851e0-743b-4a1f-a13c-c9f55be35984",
+          0.02531194295900178
+        ]
+      ]
+    },
+    "stop": {
+      "query": "work status",
+      "ranks": [
+        {
+          "source": "4:dialogue_turn_1:0",
+          "fusion": 2,
+          "top5": 2
+        },
+        {
+          "source": "4:dialogue_turn_2:2",
+          "fusion": 18,
+          "top5": null
+        }
+      ],
+      "matches_archive": false,
+      "hits": [
+        [
+          "3:dialogue_turn_25:48",
+          "f6c20b87-1245-4d34-a658-cb0c23aaeed5",
+          0.027868852459016394
+        ],
+        [
+          "4:dialogue_turn_1:0",
+          "184c6621-23f4-4b44-b8f8-ab13f895191a",
+          0.027419354838709678
+        ],
+        [
+          "1:dialogue_turn_34:66",
+          "60dcfa7e-d9ec-499e-94df-4f1f50eafa7b",
+          0.026984126984126982
+        ],
+        [
+          "2:dialogue_turn_3:4",
+          "c00cad40-24d5-4174-b1c7-326ef3f3ee68",
+          0.025484154929577466
+        ],
+        [
+          "1:dialogue_turn_2:2",
+          "fb960fdb-05e3-4f7b-b2bc-4ade0ded921a",
+          0.025430253623188404
+        ]
+      ]
+    },
+    "A": {
+      "ranks": [
+        {
+          "source": "4:dialogue_turn_1:0",
+          "fusion": 3,
+          "top5": 3,
+          "native": 3,
+          "wide": 3,
+          "reason": "命中"
+        },
+        {
+          "source": "4:dialogue_turn_2:2",
+          "fusion": 1,
+          "top5": 1,
+          "native": 1,
+          "wide": 1,
+          "reason": "命中"
+        }
+      ],
+      "hits": [
+        [
+          "4:dialogue_turn_2:2",
+          "77580dcd-b1e3-41c3-aee6-245d73f8931b",
+          0.027868852459016394
+        ],
+        [
+          "3:dialogue_turn_25:48",
+          "f6c20b87-1245-4d34-a658-cb0c23aaeed5",
+          0.027163338453661034
+        ],
+        [
+          "4:dialogue_turn_1:0",
+          "184c6621-23f4-4b44-b8f8-ab13f895191a",
+          0.02673611111111111
+        ],
+        [
+          "1:dialogue_turn_34:66",
+          "60dcfa7e-d9ec-499e-94df-4f1f50eafa7b",
+          0.026322115384615385
+        ],
+        [
+          "0:dialogue_turn_2:2",
+          "0d3487ec-281e-4ad4-93c8-6aabcb6035bb",
+          0.025588491717523976
+        ]
+      ]
+    },
+    "B": {
+      "ranks": [
+        {
+          "source": "4:dialogue_turn_1:0",
+          "fusion": 2,
+          "top5": 2,
+          "native": 2,
+          "wide": 2,
+          "reason": "命中"
+        },
+        {
+          "source": "4:dialogue_turn_2:2",
+          "fusion": 8,
+          "top5": null,
+          "native": 7,
+          "wide": 7,
+          "reason": "前五之外"
+        }
+      ],
+      "hits": [
+        [
+          "3:dialogue_turn_25:48",
+          "f6c20b87-1245-4d34-a658-cb0c23aaeed5",
+          0.03252247488101534
+        ],
+        [
+          "4:dialogue_turn_1:0",
+          "184c6621-23f4-4b44-b8f8-ab13f895191a",
+          0.03200204813108039
+        ],
+        [
+          "1:dialogue_turn_34:66",
+          "60dcfa7e-d9ec-499e-94df-4f1f50eafa7b",
+          0.03149801587301587
+        ],
+        [
+          "1:dialogue_turn_6:10",
+          "c98851e0-743b-4a1f-a13c-c9f55be35984",
+          0.02946912242686891
+        ],
+        [
+          "2:dialogue_turn_3:4",
+          "c00cad40-24d5-4174-b1c7-326ef3f3ee68",
+          0.02857142857142857
+        ]
+      ]
+    }
+  },
+  {
+    "case": "formal12__p75b15745-6d32-726b-be79-d765808bbfe7__s4__Q_003",
+    "group": "holdout",
+    "question": "Did the user's health status change recently?",
+    "expanded": "health status sick illness diagnosis symptom doctor medication recovery exercise sleep",
+    "targets": [
+      "4:dialogue_turn_1:0"
+    ],
+    "original": {
+      "query": "Did the user's health status change recently?",
+      "ranks": [
+        {
+          "source": "4:dialogue_turn_1:0",
+          "fusion": 37,
+          "top5": null
+        }
+      ],
+      "matches_archive": true,
+      "hits": [
+        [
+          "3:dialogue_turn_31:60",
+          "cef6522c-9b32-47e9-aae6-82cbda68deca",
+          0.02664224664224664
+        ],
+        [
+          "3:dialogue_turn_12:22",
+          "25e035a7-4370-4417-8a4f-d95ed65e6b96",
+          0.025373134328358207
+        ],
+        [
+          "3:dialogue_turn_11:20",
+          "3a63f15d-e074-4e62-a093-41461053efcf",
+          0.024771007566706492
+        ],
+        [
+          "4:dialogue_turn_6:10",
+          "f43a920c-33e3-40ff-8a90-1619548fb067",
+          0.024362041467304626
+        ],
+        [
+          "2:dialogue_turn_48:94",
+          "0d362132-5ae3-4070-ac23-4bb6db8cc589",
+          0.023102554609403924
+        ]
+      ]
+    },
+    "stop": {
+      "query": "health status",
+      "ranks": [
+        {
+          "source": "4:dialogue_turn_1:0",
+          "fusion": 7,
+          "top5": null
+        }
+      ],
+      "matches_archive": false,
+      "hits": [
+        [
+          "2:dialogue_turn_5:8",
+          "61d581d2-9bf8-4e79-98a5-2481d9ce864e",
+          0.027868852459016394
+        ],
+        [
+          "3:dialogue_turn_25:48",
+          "f6c20b87-1245-4d34-a658-cb0c23aaeed5",
+          0.027163338453661034
+        ],
+        [
+          "1:dialogue_turn_34:66",
+          "60dcfa7e-d9ec-499e-94df-4f1f50eafa7b",
+          0.026495726495726495
+        ],
+        [
+          "3:dialogue_turn_11:20",
+          "3a63f15d-e074-4e62-a093-41461053efcf",
+          0.026129032258064518
+        ],
+        [
+          "2:dialogue_turn_3:4",
+          "c00cad40-24d5-4174-b1c7-326ef3f3ee68",
+          0.026072761194029848
+        ]
+      ]
+    },
+    "A": {
+      "ranks": [
+        {
+          "source": "4:dialogue_turn_1:0",
+          "fusion": 6,
+          "top5": null,
+          "native": 6,
+          "wide": 6,
+          "reason": "前五之外"
+        }
+      ],
+      "hits": [
+        [
+          "2:dialogue_turn_6:10",
+          "21729b7e-7006-4e6c-9c2e-14642ea18327",
+          0.02733094262295082
+        ],
+        [
+          "4:dialogue_turn_2:2",
+          "7d28fa19-a64e-4638-8218-f939c8fdc4f5",
+          0.026674937965260548
+        ],
+        [
+          "2:dialogue_turn_5:8",
+          "61d581d2-9bf8-4e79-98a5-2481d9ce864e",
+          0.02598818718764198
+        ],
+        [
+          "1:dialogue_turn_34:66",
+          "60dcfa7e-d9ec-499e-94df-4f1f50eafa7b",
+          0.024940514817218255
+        ],
+        [
+          "3:dialogue_turn_25:48",
+          "f6c20b87-1245-4d34-a658-cb0c23aaeed5",
+          0.024258706467661692
+        ]
+      ]
+    },
+    "B": {
+      "ranks": [
+        {
+          "source": "4:dialogue_turn_1:0",
+          "fusion": 12,
+          "top5": null,
+          "native": null,
+          "wide": 12,
+          "reason": "前五之外"
+        }
+      ],
+      "hits": [
+        [
+          "2:dialogue_turn_5:8",
+          "61d581d2-9bf8-4e79-98a5-2481d9ce864e",
+          0.030798389007344232
+        ],
+        [
+          "3:dialogue_turn_12:22",
+          "25e035a7-4370-4417-8a4f-d95ed65e6b96",
+          0.0304147465437788
+        ],
+        [
+          "3:dialogue_turn_11:20",
+          "3a63f15d-e074-4e62-a093-41461053efcf",
+          0.02976190476190476
+        ],
+        [
+          "2:dialogue_turn_3:4",
+          "c00cad40-24d5-4174-b1c7-326ef3f3ee68",
+          0.028577260665441927
+        ],
+        [
+          "2:dialogue_turn_48:94",
+          "0d362132-5ae3-4070-ac23-4bb6db8cc589",
+          0.028371628371628373
+        ]
+      ]
+    }
+  },
+  {
+    "case": "formal12__p75b15745-6d32-726b-be79-d765808bbfe7__s4__Q_004",
+    "group": "holdout",
+    "question": "What changed in the user's health status?",
+    "expanded": "health status sick illness diagnosis symptom doctor medication recovery exercise sleep",
+    "targets": [
+      "4:dialogue_turn_1:0"
+    ],
+    "original": {
+      "query": "What changed in the user's health status?",
+      "ranks": [
+        {
+          "source": "4:dialogue_turn_1:0",
+          "fusion": 27,
+          "top5": null
+        }
+      ],
+      "matches_archive": true,
+      "hits": [
+        [
+          "4:dialogue_turn_36:70",
+          "8d7cdf34-d2a6-4bae-ad82-44d148cd13c7",
+          0.025576036866359446
+        ],
+        [
+          "4:dialogue_turn_31:60",
+          "eff7fdb4-390b-4083-9e76-471f58c9f4a6",
+          0.02552954292084727
+        ],
+        [
+          "1:dialogue_turn_36:70",
+          "171fccf3-a613-44e4-9580-aa4c9836d175",
+          0.025445632798573974
+        ],
+        [
+          "2:dialogue_turn_5:8",
+          "61d581d2-9bf8-4e79-98a5-2481d9ce864e",
+          0.024827177562709857
+        ],
+        [
+          "3:dialogue_turn_25:48",
+          "f6c20b87-1245-4d34-a658-cb0c23aaeed5",
+          0.023806729264475746
+        ]
+      ]
+    },
+    "stop": {
+      "query": "health status",
+      "ranks": [
+        {
+          "source": "4:dialogue_turn_1:0",
+          "fusion": 7,
+          "top5": null
+        }
+      ],
+      "matches_archive": false,
+      "hits": [
+        [
+          "2:dialogue_turn_5:8",
+          "61d581d2-9bf8-4e79-98a5-2481d9ce864e",
+          0.027868852459016394
+        ],
+        [
+          "3:dialogue_turn_25:48",
+          "f6c20b87-1245-4d34-a658-cb0c23aaeed5",
+          0.027163338453661034
+        ],
+        [
+          "1:dialogue_turn_34:66",
+          "60dcfa7e-d9ec-499e-94df-4f1f50eafa7b",
+          0.026495726495726495
+        ],
+        [
+          "3:dialogue_turn_11:20",
+          "3a63f15d-e074-4e62-a093-41461053efcf",
+          0.026129032258064518
+        ],
+        [
+          "2:dialogue_turn_3:4",
+          "c00cad40-24d5-4174-b1c7-326ef3f3ee68",
+          0.026072761194029848
+        ]
+      ]
+    },
+    "A": {
+      "ranks": [
+        {
+          "source": "4:dialogue_turn_1:0",
+          "fusion": 6,
+          "top5": null,
+          "native": 6,
+          "wide": 6,
+          "reason": "前五之外"
+        }
+      ],
+      "hits": [
+        [
+          "2:dialogue_turn_6:10",
+          "21729b7e-7006-4e6c-9c2e-14642ea18327",
+          0.02733094262295082
+        ],
+        [
+          "4:dialogue_turn_2:2",
+          "7d28fa19-a64e-4638-8218-f939c8fdc4f5",
+          0.026674937965260548
+        ],
+        [
+          "2:dialogue_turn_5:8",
+          "61d581d2-9bf8-4e79-98a5-2481d9ce864e",
+          0.02598818718764198
+        ],
+        [
+          "1:dialogue_turn_34:66",
+          "60dcfa7e-d9ec-499e-94df-4f1f50eafa7b",
+          0.024940514817218255
+        ],
+        [
+          "3:dialogue_turn_25:48",
+          "f6c20b87-1245-4d34-a658-cb0c23aaeed5",
+          0.024258706467661692
+        ]
+      ]
+    },
+    "B": {
+      "ranks": [
+        {
+          "source": "4:dialogue_turn_1:0",
+          "fusion": 9,
+          "top5": null,
+          "native": 9,
+          "wide": 9,
+          "reason": "前五之外"
+        }
+      ],
+      "hits": [
+        [
+          "2:dialogue_turn_5:8",
+          "61d581d2-9bf8-4e79-98a5-2481d9ce864e",
+          0.03149801587301587
+        ],
+        [
+          "3:dialogue_turn_25:48",
+          "f6c20b87-1245-4d34-a658-cb0c23aaeed5",
+          0.03076923076923077
+        ],
+        [
+          "1:dialogue_turn_34:66",
+          "60dcfa7e-d9ec-499e-94df-4f1f50eafa7b",
+          0.03055037313432836
+        ],
+        [
+          "2:dialogue_turn_3:4",
+          "c00cad40-24d5-4174-b1c7-326ef3f3ee68",
+          0.02964426877470356
+        ],
+        [
+          "3:dialogue_turn_12:22",
+          "25e035a7-4370-4417-8a4f-d95ed65e6b96",
+          0.02877846790890269
+        ]
+      ]
+    }
+  },
+  {
+    "case": "formal12__p9841f645-49ad-3de3-9010-cef938781102__s4__Q_001",
+    "group": "holdout",
+    "question": "Has the user's social status changed recently?",
+    "expanded": "social status friends hangout meet event party frequency alone",
+    "targets": [
+      "4:dialogue_turn_1:0"
+    ],
+    "original": {
+      "query": "Has the user's social status changed recently?",
+      "ranks": [
+        {
+          "source": "4:dialogue_turn_1:0",
+          "fusion": 149,
+          "top5": null
+        }
+      ],
+      "matches_archive": true,
+      "hits": [
+        [
+          "0:dialogue_turn_1:0",
+          "2309d722-0d03-4f71-9bba-b4d57d3609e6",
+          0.023738184412341712
+        ],
+        [
+          "3:dialogue_turn_27:52",
+          "b215897f-338e-4a61-8ee8-a42737740467",
+          0.02315808959644576
+        ],
+        [
+          "3:dialogue_turn_44:86",
+          "ddf5e702-32a6-4220-9cc2-f3b863ab19a6",
+          0.022058823529411763
+        ],
+        [
+          "0:dialogue_turn_7:12",
+          "07b4c1fc-237f-4464-908d-d472cd9c8465",
+          0.021988636363636363
+        ],
+        [
+          "3:dialogue_turn_7:12",
+          "afad5bf9-bb85-49a4-8bb2-1d75f45cdbab",
+          0.021666666666666667
+        ]
+      ]
+    },
+    "stop": {
+      "query": "social status",
+      "ranks": [
+        {
+          "source": "4:dialogue_turn_1:0",
+          "fusion": 146,
+          "top5": null
+        }
+      ],
+      "matches_archive": false,
+      "hits": [
+        [
+          "2:dialogue_turn_1:0",
+          "2216f649-a187-4728-9b66-d9b8b436dcb2",
+          0.02639344262295082
+        ],
+        [
+          "1:dialogue_turn_1:0",
+          "78801c2d-a2d2-4093-95b5-ba54ead13701",
+          0.02598818718764198
+        ],
+        [
+          "2:dialogue_turn_10:18",
+          "c2176402-a215-4955-8000-3c786c5bea6e",
+          0.025783076203833567
+        ],
+        [
+          "0:dialogue_turn_6:10",
+          "4ba60e11-bfd5-4986-9435-027a03855497",
+          0.025332475332475332
+        ],
+        [
+          "0:dialogue_turn_29:56",
+          "82f67580-ffda-46b7-bc60-0d369a8ce481",
+          0.02453226823628337
+        ]
+      ]
+    },
+    "A": {
+      "ranks": [
+        {
+          "source": "4:dialogue_turn_1:0",
+          "fusion": 40,
+          "top5": null,
+          "native": null,
+          "wide": 30,
+          "reason": "前五之外"
+        }
+      ],
+      "hits": [
+        [
+          "4:dialogue_turn_3:4",
+          "6e8b2f3b-7a9c-431d-8e25-1dee8b54c750",
+          0.02733094262295082
+        ],
+        [
+          "2:dialogue_turn_3:4",
+          "3e677933-5e84-40bc-9620-0fac63819ca4",
+          0.026495726495726495
+        ],
+        [
+          "0:dialogue_turn_13:24",
+          "d460d92c-6acd-4fb2-b8cf-dd2a0cdd176a",
+          0.026423149905123337
+        ],
+        [
+          "2:dialogue_turn_11:20",
+          "58b07cf4-9036-426d-8375-9a5dc925cef6",
+          0.025332475332475332
+        ],
+        [
+          "4:dialogue_turn_22:42",
+          "d7ed1f26-fd7f-4ff5-be85-de4886255e8b",
+          0.02389973210868733
+        ]
+      ]
+    },
+    "B": {
+      "ranks": [
+        {
+          "source": "4:dialogue_turn_1:0",
+          "fusion": 107,
+          "top5": null,
+          "native": null,
+          "wide": 80,
+          "reason": "前五之外"
+        }
+      ],
+      "hits": [
+        [
+          "2:dialogue_turn_3:4",
+          "3e677933-5e84-40bc-9620-0fac63819ca4",
+          0.0304147465437788
+        ],
+        [
+          "3:dialogue_turn_27:52",
+          "b215897f-338e-4a61-8ee8-a42737740467",
+          0.02946236559139785
+        ],
+        [
+          "0:dialogue_turn_6:10",
+          "4ba60e11-bfd5-4986-9435-027a03855497",
+          0.028438886647841874
+        ],
+        [
+          "3:dialogue_turn_44:86",
+          "ddf5e702-32a6-4220-9cc2-f3b863ab19a6",
+          0.028373015873015873
+        ],
+        [
+          "0:dialogue_turn_1:0",
+          "2309d722-0d03-4f71-9bba-b4d57d3609e6",
+          0.02788769549651404
+        ]
+      ]
+    }
+  },
+  {
+    "case": "formal12__p9841f645-49ad-3de3-9010-cef938781102__s4__Q_002",
+    "group": "holdout",
+    "question": "How has the user's social status changed?",
+    "expanded": "social status friends hangout meet event party frequency alone",
+    "targets": [
+      "4:dialogue_turn_1:0"
+    ],
+    "original": {
+      "query": "How has the user's social status changed?",
+      "ranks": [
+        {
+          "source": "4:dialogue_turn_1:0",
+          "fusion": 156,
+          "top5": null
+        }
+      ],
+      "matches_archive": true,
+      "hits": [
+        [
+          "4:dialogue_turn_24:46",
+          "6b4c9096-99bb-4e29-a81c-9f70ce3a9c84",
+          0.027240143369175625
+        ],
+        [
+          "0:dialogue_turn_1:0",
+          "2309d722-0d03-4f71-9bba-b4d57d3609e6",
+          0.025832376578645233
+        ],
+        [
+          "4:dialogue_turn_18:34",
+          "bc892315-e52f-4bdf-8493-6a4e5c19c3ff",
+          0.02430675081277491
+        ],
+        [
+          "2:dialogue_turn_10:18",
+          "63661d69-ecf3-4477-8e01-19b86de09b9d",
+          0.023975409836065574
+        ],
+        [
+          "2:dialogue_turn_1:0",
+          "2216f649-a187-4728-9b66-d9b8b436dcb2",
+          0.02325870646766169
+        ]
+      ]
+    },
+    "stop": {
+      "query": "social status",
+      "ranks": [
+        {
+          "source": "4:dialogue_turn_1:0",
+          "fusion": 146,
+          "top5": null
+        }
+      ],
+      "matches_archive": false,
+      "hits": [
+        [
+          "2:dialogue_turn_1:0",
+          "2216f649-a187-4728-9b66-d9b8b436dcb2",
+          0.02639344262295082
+        ],
+        [
+          "1:dialogue_turn_1:0",
+          "78801c2d-a2d2-4093-95b5-ba54ead13701",
+          0.02598818718764198
+        ],
+        [
+          "2:dialogue_turn_10:18",
+          "c2176402-a215-4955-8000-3c786c5bea6e",
+          0.025783076203833567
+        ],
+        [
+          "0:dialogue_turn_6:10",
+          "4ba60e11-bfd5-4986-9435-027a03855497",
+          0.025332475332475332
+        ],
+        [
+          "0:dialogue_turn_29:56",
+          "82f67580-ffda-46b7-bc60-0d369a8ce481",
+          0.02453226823628337
+        ]
+      ]
+    },
+    "A": {
+      "ranks": [
+        {
+          "source": "4:dialogue_turn_1:0",
+          "fusion": 40,
+          "top5": null,
+          "native": null,
+          "wide": 30,
+          "reason": "前五之外"
+        }
+      ],
+      "hits": [
+        [
+          "4:dialogue_turn_3:4",
+          "6e8b2f3b-7a9c-431d-8e25-1dee8b54c750",
+          0.02733094262295082
+        ],
+        [
+          "2:dialogue_turn_3:4",
+          "3e677933-5e84-40bc-9620-0fac63819ca4",
+          0.026495726495726495
+        ],
+        [
+          "0:dialogue_turn_13:24",
+          "d460d92c-6acd-4fb2-b8cf-dd2a0cdd176a",
+          0.026423149905123337
+        ],
+        [
+          "2:dialogue_turn_11:20",
+          "58b07cf4-9036-426d-8375-9a5dc925cef6",
+          0.025332475332475332
+        ],
+        [
+          "4:dialogue_turn_22:42",
+          "d7ed1f26-fd7f-4ff5-be85-de4886255e8b",
+          0.02389973210868733
+        ]
+      ]
+    },
+    "B": {
+      "ranks": [
+        {
+          "source": "4:dialogue_turn_1:0",
+          "fusion": 100,
+          "top5": null,
+          "native": null,
+          "wide": 76,
+          "reason": "前五之外"
+        }
+      ],
+      "hits": [
+        [
+          "2:dialogue_turn_10:18",
+          "63661d69-ecf3-4477-8e01-19b86de09b9d",
+          0.030330882352941176
+        ],
+        [
+          "0:dialogue_turn_6:10",
+          "4ba60e11-bfd5-4986-9435-027a03855497",
+          0.029631255487269532
+        ],
+        [
+          "2:dialogue_turn_1:0",
+          "2216f649-a187-4728-9b66-d9b8b436dcb2",
+          0.02804284323271665
+        ],
+        [
+          "3:dialogue_turn_27:52",
+          "b215897f-338e-4a61-8ee8-a42737740467",
+          0.02782608695652174
+        ],
+        [
+          "0:dialogue_turn_1:0",
+          "2309d722-0d03-4f71-9bba-b4d57d3609e6",
+          0.027623285131627734
+        ]
+      ]
+    }
+  }
+]

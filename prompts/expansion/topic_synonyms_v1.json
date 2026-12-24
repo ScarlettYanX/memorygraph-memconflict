@@ -1,0 +1,30 @@
+[
+  [
+    "marital|relationship",
+    "marital status married wedding spouse divorce divorced single dating relationship partner"
+  ],
+  [
+    "career|employment",
+    "career situation job title position role employer company industry career work entrepreneur startup business"
+  ],
+  [
+    "company|employer",
+    "company employer workplace organization business startup firm"
+  ],
+  [
+    "job title",
+    "job title position role promotion senior junior"
+  ],
+  [
+    "social",
+    "social status friends hangout meet event party frequency alone"
+  ],
+  [
+    "health",
+    "health status sick illness diagnosis symptom doctor medication recovery exercise sleep"
+  ],
+  [
+    "work status",
+    "work status working job employed unemployed stopped quit layoff break"
+  ]
+]

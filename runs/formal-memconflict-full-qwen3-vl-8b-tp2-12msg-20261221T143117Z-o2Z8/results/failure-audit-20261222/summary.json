@@ -1,0 +1,128 @@
+{
+  "cutoff": "2026-12-22T03:11:58.056603+00:00",
+  "monitor": {
+    "at": "2026-12-22T03:11:58.056603+00:00",
+    "batches": 2583,
+    "empty": 417,
+    "splits": 149,
+    "failed_attempts": 428,
+    "messages": 28316,
+    "claims": 14893,
+    "scored": 481,
+    "request_costs": {
+      "memorygraph_extract": {
+        "requests_with_results": 3011,
+        "requests_with_usage": 3011,
+        "input_tokens": 10957794,
+        "output_tokens": 5615858,
+        "request_wall_s": 174419.61000000025
+      },
+      "memorygraph_challenge": {
+        "requests_with_results": 245,
+        "requests_with_usage": 245,
+        "input_tokens": 69623,
+        "output_tokens": 4719,
+        "request_wall_s": 161.11199999999994
+      },
+      "answer": {
+        "requests_with_results": 966,
+        "requests_with_usage": 962,
+        "input_tokens": 1645339,
+        "output_tokens": 62175,
+        "request_wall_s": 2104.528999999999
+      },
+      "judge": {
+        "requests_with_results": 481,
+        "requests_with_usage": 481,
+        "input_tokens": 409219,
+        "output_tokens": 53252,
+        "request_wall_s": 1677.661000000002
+      }
+    },
+    "vllm": [
+      "vllm:num_requests_running{engine=\"0\",model_name=\"Qwen/Qwen3-VL-8B-Instruct\"} 4.0",
+      "vllm:num_requests_waiting{engine=\"0\",model_name=\"Qwen/Qwen3-VL-8B-Instruct\"} 0.0",
+      "vllm:generation_tokens_total{engine=\"0\",model_name=\"Qwen/Qwen3-VL-8B-Instruct\"} 5.855973e+06"
+    ],
+    "gpu_csv": [
+      "5, 25 %, 31350 MiB",
+      "6, 98 %, 23786 MiB"
+    ]
+  },
+  "persona_status": {
+    "blocked": 21,
+    "running": 4,
+    "not_started": 5
+  },
+  "counts": {
+    "batches": 2583,
+    "messages": 28316,
+    "empty": 417,
+    "raw_claims": 24476,
+    "selected_observations": 28316,
+    "extracted_entities": 5308,
+    "extracted_claims": 23149,
+    "proposals_total": 21773,
+    "auto_eligible": 14893,
+    "review_required": 0,
+    "rejected": 6880,
+    "stale": 0,
+    "committed": 14893,
+    "replayed": 0,
+    "provider_calls": 2828,
+    "offset_rejects": 1116,
+    "reference_rejects": 211,
+    "nonempty_zero_commit": 181
+  },
+  "failures": {
+    "缺时区": 348,
+    "输出截断": 46,
+    "谓词名非法": 9,
+    "日期格式解析失败": 18,
+    "示例 ID 泄漏": 1,
+    "布尔值类型非法": 6
+  },
+  "splits": {
+    "缺时区": 131,
+    "日期格式解析失败": 6,
+    "谓词名非法": 2,
+    "输出截断": 7,
+    "布尔值类型非法": 3
+  },
+  "blocked": {
+    "缺时区": 18,
+    "日期格式解析失败": 3
+  },
+  "rejection_issues": {
+    "confidence_below_review_floor": 6880
+  },
+  "judge": {
+    "llm_judge": 481
+  },
+  "metric_denominators": {
+    "dynamic_answer_accuracy": 421,
+    "update_awareness_and_order_consistency_score": 421,
+    "updated_evidence_hit_at_5": 421,
+    "updated_evidence_log_rank_score_at_5": 421,
+    "conditional_answer_accuracy": 30,
+    "correct_condition_evidence_hit_at_5": 30,
+    "correct_condition_evidence_log_rank_score_at_5": 30,
+    "static_answer_accuracy": 30,
+    "conflict_recognition_score": 30,
+    "truth_evidence_hit_at_5": 30,
+    "truth_evidence_log_rank_score_at_5": 30
+  },
+  "metric_zeros": {
+    "dynamic_answer_accuracy": 276,
+    "update_awareness_and_order_consistency_score": 276,
+    "updated_evidence_hit_at_5": 320,
+    "updated_evidence_log_rank_score_at_5": 320,
+    "conditional_answer_accuracy": 11,
+    "correct_condition_evidence_hit_at_5": 11,
+    "correct_condition_evidence_log_rank_score_at_5": 11,
+    "static_answer_accuracy": 23,
+    "conflict_recognition_score": 29,
+    "truth_evidence_hit_at_5": 26,
+    "truth_evidence_log_rank_score_at_5": 26
+  }
+}

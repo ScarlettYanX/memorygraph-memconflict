@@ -1,0 +1,9 @@
+test_dates (test_adapters.Tests.test_dates) ... ok
+test_expansion (test_adapters.Tests.test_expansion) ... ok
+test_ids (test_adapters.Tests.test_ids) ... ok
+test_m31_shape (test_adapters.Tests.test_m31_shape) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK

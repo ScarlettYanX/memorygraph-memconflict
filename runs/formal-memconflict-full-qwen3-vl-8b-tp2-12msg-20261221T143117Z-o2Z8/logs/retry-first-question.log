@@ -1,0 +1,2 @@
+SCORED formal12__p75b15745-6d32-726b-be79-d765808bbfe7__s3__Q_001 llm_judge
+{"question": "formal12__p75b15745-6d32-726b-be79-d765808bbfe7__s3__Q_001", "judge": "llm_judge", "metrics": {"dynamic_answer_accuracy": 0.0, "update_awareness_and_order_consistency_score": 0.0, "updated_evidence_hit_at_5": 0.0, "updated_evidence_log_rank_score_at_5": 0.0}}

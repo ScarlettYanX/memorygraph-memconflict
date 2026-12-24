@@ -1,0 +1,62 @@
+[
+  {
+    "path": "/home/yxr/experiments/memorygraph_memconflict_125/runs/formal-memconflict-full-qwen3-vl-8b-tp2-12msg-20261221T143117Z-o2Z8/units/persona-75b15745-6d32-726b-be79-d765808bbfe7/questions/formal12__p75b15745-6d32-726b-be79-d765808bbfe7__s3__Q_001/scored.json",
+    "question": "Has their marital status changed recently?",
+    "rewrite": "marital status"
+  },
+  {
+    "path": "/home/yxr/experiments/memorygraph_memconflict_125/runs/formal-memconflict-full-qwen3-vl-8b-tp2-12msg-20261221T143117Z-o2Z8/units/persona-75b15745-6d32-726b-be79-d765808bbfe7/questions/formal12__p75b15745-6d32-726b-be79-d765808bbfe7__s3__Q_002/scored.json",
+    "question": "How did their marital status change?",
+    "rewrite": "marital status"
+  },
+  {
+    "path": "/home/yxr/experiments/memorygraph_memconflict_125/runs/formal-memconflict-full-qwen3-vl-8b-tp2-12msg-20261221T143117Z-o2Z8/units/persona-9841f645-49ad-3de3-9010-cef938781102/questions/formal12__p9841f645-49ad-3de3-9010-cef938781102__s3__Q_001/scored.json",
+    "question": "Did the user's marital status change recently?",
+    "rewrite": "marital status"
+  },
+  {
+    "path": "/home/yxr/experiments/memorygraph_memconflict_125/runs/formal-memconflict-full-qwen3-vl-8b-tp2-12msg-20261221T143117Z-o2Z8/units/persona-75b15745-6d32-726b-be79-d765808bbfe7/questions/formal12__p75b15745-6d32-726b-be79-d765808bbfe7__s3__Q_003/scored.json",
+    "question": "How did their career situation change?",
+    "rewrite": "career situation"
+  },
+  {
+    "path": "/home/yxr/experiments/memorygraph_memconflict_125/runs/formal-memconflict-full-qwen3-vl-8b-tp2-12msg-20261221T143117Z-o2Z8/units/persona-75b15745-6d32-726b-be79-d765808bbfe7/questions/formal12__p75b15745-6d32-726b-be79-d765808bbfe7__s3__Q_004/scored.json",
+    "question": "What changed about their company?",
+    "rewrite": "company"
+  },
+  {
+    "path": "/home/yxr/experiments/memorygraph_memconflict_125/runs/formal-memconflict-full-qwen3-vl-8b-tp2-12msg-20261221T143117Z-o2Z8/units/persona-75b15745-6d32-726b-be79-d765808bbfe7/questions/formal12__p75b15745-6d32-726b-be79-d765808bbfe7__s3__Q_005/scored.json",
+    "question": "What changed about their job title?",
+    "rewrite": "job title"
+  },
+  {
+    "path": "/home/yxr/experiments/memorygraph_memconflict_125/runs/formal-memconflict-full-qwen3-vl-8b-tp2-12msg-20261221T143117Z-o2Z8/units/persona-75b15745-6d32-726b-be79-d765808bbfe7/questions/formal12__p75b15745-6d32-726b-be79-d765808bbfe7__s4__Q_001/scored.json",
+    "question": "Did the user's work status change recently?",
+    "rewrite": "work status"
+  },
+  {
+    "path": "/home/yxr/experiments/memorygraph_memconflict_125/runs/formal-memconflict-full-qwen3-vl-8b-tp2-12msg-20261221T143117Z-o2Z8/units/persona-75b15745-6d32-726b-be79-d765808bbfe7/questions/formal12__p75b15745-6d32-726b-be79-d765808bbfe7__s4__Q_002/scored.json",
+    "question": "What changed in the user's work status?",
+    "rewrite": "work status"
+  },
+  {
+    "path": "/home/yxr/experiments/memorygraph_memconflict_125/runs/formal-memconflict-full-qwen3-vl-8b-tp2-12msg-20261221T143117Z-o2Z8/units/persona-75b15745-6d32-726b-be79-d765808bbfe7/questions/formal12__p75b15745-6d32-726b-be79-d765808bbfe7__s4__Q_003/scored.json",
+    "question": "Did the user's health status change recently?",
+    "rewrite": "health status"
+  },
+  {
+    "path": "/home/yxr/experiments/memorygraph_memconflict_125/runs/formal-memconflict-full-qwen3-vl-8b-tp2-12msg-20261221T143117Z-o2Z8/units/persona-75b15745-6d32-726b-be79-d765808bbfe7/questions/formal12__p75b15745-6d32-726b-be79-d765808bbfe7__s4__Q_004/scored.json",
+    "question": "What changed in the user's health status?",
+    "rewrite": "health status"
+  },
+  {
+    "path": "/home/yxr/experiments/memorygraph_memconflict_125/runs/formal-memconflict-full-qwen3-vl-8b-tp2-12msg-20261221T143117Z-o2Z8/units/persona-9841f645-49ad-3de3-9010-cef938781102/questions/formal12__p9841f645-49ad-3de3-9010-cef938781102__s4__Q_001/scored.json",
+    "question": "Has the user's social status changed recently?",
+    "rewrite": "social status"
+  },
+  {
+    "path": "/home/yxr/experiments/memorygraph_memconflict_125/runs/formal-memconflict-full-qwen3-vl-8b-tp2-12msg-20261221T143117Z-o2Z8/units/persona-9841f645-49ad-3de3-9010-cef938781102/questions/formal12__p9841f645-49ad-3de3-9010-cef938781102__s4__Q_002/scored.json",
+    "question": "How has the user's social status changed?",
+    "rewrite": "social status"
+  }
+]

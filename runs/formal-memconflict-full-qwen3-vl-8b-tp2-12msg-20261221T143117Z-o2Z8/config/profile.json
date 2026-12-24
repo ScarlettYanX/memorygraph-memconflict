@@ -1,0 +1,28 @@
+{
+  "enable_thinking": false,
+  "precision": "bf16",
+  "quant_method": null,
+  "weights": "/data/shared_data/Qwen/Qwen3-VL-8B-Instruct",
+  "served_model": "Qwen/Qwen3-VL-8B-Instruct",
+  "upstream": "http://127.0.0.1:18468",
+  "gateway_port": 18512,
+  "persona_concurrency": 4,
+  "gateway_concurrency": 4,
+  "engine_max_num_seqs": 4,
+  "output_limit": 8192,
+  "context": 16384,
+  "read_timeout_s": 1800,
+  "queue_timeout_s": 600,
+  "retry_backoff_s": [
+    1,
+    2
+  ],
+  "shared_pilot": false,
+  "cache_version": 1,
+  "enable_prefix_caching": true,
+  "concurrency": 4,
+  "dream_batch_size": 12,
+  "scope": "official_full",
+  "temperature": 0.7,
+  "top_p": 0.8
+}
