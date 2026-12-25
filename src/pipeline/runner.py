@@ -271,6 +271,9 @@ def build(db, bank, pid, sess, offset, items, out, depth=0):
         return [existing]
     split = trace / "split.json"
     if not split.exists():
+        # Deterministic validation errors: 0 retries, 0 splits.
+        # Truncation/context errors: 0 retries, split in half (max depth 2).
+        # Network/5xx/timeout: up to 2 unchanged retries with backoff.
         for retry in range(3):
             folder = attempt(trace/"attempts", f"{PROFILE['experiment']}__p{pid}__s{int(sid):02d}__m{offset+1:02d}-m{offset+len(items):02d}__extract")
             try:
